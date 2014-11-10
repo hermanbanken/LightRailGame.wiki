@@ -1,6 +1,6 @@
 Group:
 
-- Pawel Kolodziejczwk - Lead
+- Paweł Kołodziejczyk - Lead
 - Rendong Liu - Lead design
 - Songsheng Yang - Lead programmer
 - Herman Banken - Lead testing
