@@ -7,6 +7,8 @@ In the game you'll see a top down view of the city's (simplified) light rail map
 - the stops where people get in/out
 - depot's where trains are stored at night and where drivers needs to go when their shift is over.
 
+![First Sketch Herman](https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/light-rail-1.png)
+
 When you first start you see the city and the light rail trains are moving along a path (eg. circular: station A, B, C, A or bidirectional: station A B C B A). There are some possible interactions:
 
 - *Tapping* a train selects it and shows the path the train follows by highlighting it.
@@ -25,9 +27,7 @@ When a train is broken you can perform several actions:
 - leave it
 - re-route other trains around it using a different track
 
-To prevent angry customers you need to make sure the any re-route does contain the same stops. When a stop is not connected people will get angry waiting. To 'connect' a stop near a blockage it is possible to connect it to another stop by assigning a *walking/bus route* by dragging a stop to another stop as shown in the picture:
-
-![First Sketch Herman](https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/light-rail-1.png)
+To prevent angry customers you need to make sure the any re-route does contain the same stops. When a stop is not connected people will get angry waiting. To 'connect' a stop near a blockage it is possible to connect it to another stop by assigning a *walking/bus route* by dragging a stop to another stop as shown in the picture.
 
 There are several (optional) mechanics that can be implemented:
 
