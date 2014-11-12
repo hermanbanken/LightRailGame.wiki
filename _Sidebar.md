@@ -2,7 +2,7 @@
 
 **Meetings**
 
-- [2014-11-10 Meeting with Macomi](/hermanbanken/LightRailGame/wiki/%5B2014-11-10%5D-Meeting-with-Macomi)
+- [2014-11-10 Macomi](/hermanbanken/LightRailGame/wiki/%5B2014-11-10%5D-Meeting-with-Macomi)
 
 **Concepts**
 
