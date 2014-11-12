@@ -2,10 +2,10 @@
 
 **Meetings**
 
-- [2014-11-10 Macomi](/hermanbanken/LightRailGame/wiki/%5B2014-11-10%5D-Meeting-with-Macomi)
+- [2014-11-10 Macomi](%5B2014.11.10%5D-Meeting-with-Macomi)
 
 **Concepts**
 
-- [Herman](/hermanbanken/LightRailGame/wiki/Herman)
-- [Paweł](/hermanbanken/LightRailGame/wiki/Pawe%C5%82)
-- [Songsheng](/hermanbanken/LightRailGame/wiki/Songsheng)
+- [Herman](Herman)
+- [Paweł](Pawe%C5%82)
+- [Songsheng](Songsheng)
