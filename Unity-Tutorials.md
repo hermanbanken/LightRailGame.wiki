@@ -5,3 +5,4 @@ Starting from the basics, 3D objects, colliders and how scripting comes in.
 
 [28 min] [Unity 4.3 - 2D Game Development Walkthrough](https://www.youtube.com/watch?v=4qE8cuHI93c&list=TL1vZLTXD_Kas)
 
+[40 min] [Path finding using A* library](https://www.youtube.com/watch?v=bkCLqPpopvE)
