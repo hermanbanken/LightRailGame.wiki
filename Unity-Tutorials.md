@@ -8,3 +8,5 @@ Starting from the basics, 3D objects, colliders and how scripting comes in.
 [40 min] [Path finding using A* library](https://www.youtube.com/watch?v=bkCLqPpopvE)
 
 [2 min] [Train track in Unity, using physics](https://www.youtube.com/watch?v=Vf58Ixiwbjo) has link to downloadable project
+
+A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
