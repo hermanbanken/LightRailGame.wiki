@@ -14,3 +14,5 @@ Starting from the basics, 3D objects, colliders and how scripting comes in.
 A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 
 [Curvy Spline tool](http://www.fluffyunderware.com/pages/unity-plugins/curvy.php) - awesome for creating rail tracks - costs &euro;25
+
+[SuperSplines](https://www.youtube.com/watch?v=AAfJDQggRvA) - almost exactly the same as Curvy
