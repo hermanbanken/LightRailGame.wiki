@@ -18,3 +18,5 @@ A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 [SuperSplines](https://www.youtube.com/watch?v=AAfJDQggRvA) - almost exactly the same as Curvy
 
 [Road Path Tool](https://www.youtube.com/watch?v=giyqzAYtm3s) - essentially a less fancy version of Curvy and SuperSplines, designed for creating 'roads' (so also rail tracks).
+
+[Animating Drawing of Lines](https://www.youtube.com/watch?v=Bqcu94VuVOI) - useful for animating the path of a tram to visualize the route 
