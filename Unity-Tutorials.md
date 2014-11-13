@@ -16,3 +16,5 @@ A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 [Curvy Spline tool](http://www.fluffyunderware.com/pages/unity-plugins/curvy.php) - awesome for creating rail tracks - costs &euro;25
 
 [SuperSplines](https://www.youtube.com/watch?v=AAfJDQggRvA) - almost exactly the same as Curvy
+
+[Road Path Tool](https://www.youtube.com/watch?v=giyqzAYtm3s) - essentially a less fancy version of Curvy and SuperSplines, designed for creating 'roads' (so also rail tracks).
