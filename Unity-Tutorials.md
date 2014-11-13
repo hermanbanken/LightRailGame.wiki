@@ -12,3 +12,5 @@ Starting from the basics, 3D objects, colliders and how scripting comes in.
 [.. min] [Players path restriction using curves](https://www.youtube.com/watch?v=q0MFc_72m6k) lacks downloads, explanation and downloads but kinda is what we want, maybe reverse engineer?
 
 A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
+
+[Curvy Spline tool](http://www.fluffyunderware.com/pages/unity-plugins/curvy.php) - awesome for creating rail tracks - costs &euro;25
