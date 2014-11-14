@@ -2,9 +2,9 @@
 ## Light Rail Simulator Game Concept
 
 Tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions, to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible decisions, the consequences of which are instantly provided in the game itself.  
-It is believed, that a simple stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
+It is believed, that a stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve the desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with a high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
 
-The game adequately fulfils given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate proactivity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
+The game adequately fulfills given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate pro activity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
 
 ## Game overview
 
@@ -23,7 +23,7 @@ Blockages:
 Tramcar incidents:
 *	Drunken passenger
 *	Angry mob
-*	Woman in labour
+*	Woman in labor
 *	Passenger in distress
 *	Fire on board
 *	Air-gun firing at tram
@@ -56,7 +56,7 @@ As for tramcar incidents, the player needs to perform an action as soon as possi
 
 Next to making decisions the player has a set of available power-ups that spice up the game. Although the full list and way of implementation is far from decided, some ideas already appeared on how to include this feature. They would be divided into automatic ones and other activated by the player. First would be score or speed multipliers, having effect for a given time and immediately dissipating. The ones activated by the player could add extra features for trams (like no-penalty ramming the obstacle, blowing up trams, possibly tram teleportation etc.)
 
-In the end, power-ups are to give metaphorical but fun relation to reality. In regular gameplay player makes realistic-like decisions that have probable consequences but adding power-ups adds imaginary and loose features, only to stimulate the player and increase the fun. Since score multipliers are added, power-ups are a necessary feature to increase competitiveness. 
+In the end, power-ups are to give metaphorical but fun relation to reality. In regular game-play, player makes realistic-like decisions that have probable consequences but adding power-ups adds imaginary and loose features, only to stimulate the player and increase the fun. Since score multipliers are added, power-ups are a necessary feature to increase competitiveness. 
 
 ### Animation
 
@@ -77,7 +77,7 @@ Thus, the player has to make trade-off decisions, balancing the score or maximiz
 ***
 ## Game prototype
 
-The course final version of this game is to consist of one to three different selectable maps with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behavior and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
+The course final version of this game is to consist of one to three different maps to choose from, with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behavior and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
 
 But in order for the game to be commercialized the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
@@ -89,6 +89,6 @@ The ability of a traffic controller to make decisions is constrained by the info
 
 Thus, the game could also explore the system more from the controller’s side. Normally, they sit in front of many screens with different information and relaying on voice communication with drivers and others.
 
-It might be made possible to call for extra (bus) transfer for the passengers if desired. 
+It might be made possible to call for (extra) bus transfers for the passengers if desired. 
 
 Moreover, controllers could also be putting new options they conceptualized to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
