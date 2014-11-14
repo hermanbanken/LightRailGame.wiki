@@ -68,6 +68,7 @@ It is proposed to aim for three different, point based indicators, for scoring.
 * recovery time : how successful are you dealing with blockages
 * Scale of the impact : The extent to which lines were effected
 * Size of impact : additional travel time for passengers
+
 Thus, the player has to make trade-off decisions, balancing the score or maximizing one of the parameters. For experimenting and training purposes one could install a company board which might give an extra weight to one of the indicators for for publicity reasons.
 
 In addition a performance measure related to the schedule would be interesting. To measure this there must be an schedule implemented what can be realized as an additional module.
