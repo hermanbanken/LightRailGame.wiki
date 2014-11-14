@@ -89,6 +89,6 @@ The ability of a traffic controller to make decisions is constrained by the info
 
 Thus, the game could also explore the system more from the controller’s side. Normally, they sit in front of many screens with different information and relaying on voice communication with drivers and others.
 
-It might be also be made possible to call for extra (bus) transfer for the passengers if desired. 
+It might be made possible to call for extra (bus) transfer for the passengers if desired. 
 
 Moreover, controllers could also be putting new options they conceptualized to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
