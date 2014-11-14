@@ -1,14 +1,14 @@
 # IN4302TU Building Serious Games
 ## Light Rail Simulator Game Concept
 
-Tram controllers typically use procedure-based outdated guidebooks to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible and informed decisions on their own, the consequences of which could be conveniently foreseen.  
-It is believed, that a simple simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
+Tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions, to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible decisions, the consequences of which are instantly provided in the game itself.  
+It is believed, that a simple stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
 
 The game adequately fulfils given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate proactivity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
 
 ## Game overview
 
-In general the player will be faced with a tram network map, from a top-down view, on which there are trams moving along their designed tracks. Trams advance with a given speed and stop in designated places, appearing on and disappearing from the screen when reached the edge. Normal operation of those trams would require no attention from the player. But when a disturbance occurs (and it does randomly but in short intervals), the player needs to make swift and right decisions to ensure smooth operations. The disturbances are divided into two groups: blockages and tramcar incidents, which further have several types, not yet fully established. First would block a certain part of the network from normal operation, while latter would affect only the situation in a particular tram. Initially, the disturbances could be:
+In general the player will be faced with a tram network map, from a top-down view, on which there are trams moving along their designed tracks. Trams advance with a given speed and stop in designated places, appearing on and disappearing from the screen when reaching the edge. Normal operation of those trams would require no attention from the player. But when a disturbance occurs and it does randomly in short intervals, the player needs to make swift and right decisions to ensure smooth operations. The disturbances are divided into two groups: blockages and tramcar incidents, which further have several types, not yet fully established. The first would block a certain part of the network from normal operation, while the latter would affect only the situation in a particular tram. Initially, the disturbances could be:
  
 Blockages:
 *	Car (movable object) on tracks
@@ -18,6 +18,7 @@ Blockages:
 *	Collision
 *	Derailment
 *	Defective line switch
+*       Traffic lights failure
 
 Tramcar incidents:
 *	Drunken passenger
