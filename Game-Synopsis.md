@@ -30,9 +30,25 @@ Tramcar incidents:
  
 It is expected, that one type of disturbance can eventually lead to another (e.g. too long waiting for a tram to move could result in passengers getting angry or fire on board, if not dealt with, would result in a defective tram and blockage). The difficulty of the game is to be adjusted by varying tram speed and number as well as the rate of random occurrences.
 
+## Map
+
+A network of tracks, on which the trams move is to be a fictional one with elements from a real life. In order to allow players for alterations, possibly bigger than in reality track redundancy is to be created. So the map contains:
+
+*    the tracks
+*    the normal lines (line 1, 2, 3, etc.) that ride according to some schedule, unknown and irrelevant to the player
+*    the stops where people get in/out
+*    (possible) depots where trains are stored at night and where drivers needs to go when their shift is over.
+
+
 ### Gameplay
  
-In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points.
+In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. It might be also decided to call for extra (bus) transfer for the passengers if desired. 
+
+As for tramcar incidents, the player needs to perform an action as soon as possible since its occurrence. A small amount of points is to be decreased in time intervals until the issue is resolved. If is, points for dealing with it are added and if not, extra penalty is applied. Normal interactions would include:
+
+*    Tapping a train selects it and shows the path the train follows by highlighting it.
+*    Touch down + drag on a running train allows to change it's path by dragging a mouse (finger) along the stations it should visit.
+
 
 ### Power-ups
 
@@ -45,6 +61,13 @@ In the end, power-ups are to give metaphorical but fun relation to reality. In r
 It is proposed to include two different, point based indicators for scoring. One would be connected to the performance of the tram network, i.e. indirectly costs, smooth operations, successful dealing with blockages or incidents. The other would indicate passengers' utility, implicitly related to the waiting time, detour size, swift resolving of incidents etc. Ideally these two would be inversely correlated, meaning that scoring high on one would result in little or no gain in the other. Thus, the player is to make trade-off decisions, balancing the score or maximizing one of the parameters. 
 
 ***
-Work in progress!
+## Game prototype
+
+The course final version of this game is to consist of one to three different maps
 
 (ii) what exactly you think will consist your game prototype of, and what needs to be done afterwards to get it fully up and running (i.e. make the definitive game). Think of hardware, décor, costs, licenses, etc. 
+
+### Future additions
+The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. That person is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in suboptimal decisions.
+
+Thus, the game could also explore the system more from the controller’s side. Normally, these they sit in front of many screens with different information and relaying on voice communication with drivers and others.
