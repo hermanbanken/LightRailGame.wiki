@@ -38,17 +38,19 @@ A network of tracks, on which the trams move is to be a fictional one with eleme
 *    the tracks
 *    the normal lines (line 1, 2, 3, etc.) that ride according to some schedule, unknown and irrelevant to the player
 *    the stops where people get in/out
-*    tram crossings steered by traffic lights
+*    tram crossings
 *    (possible) depots where trains are stored at night and where drivers needs to go when their shift is over
 
 ### Gameplay
  
-In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. It might be also decided to call for extra (bus) transfer for the passengers if desired. 
+In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. 
 
 As for tramcar incidents, the player needs to perform an action as soon as possible since its occurrence. A small amount of points is to be decreased in time intervals until the issue is resolved. If is, points for dealing with it are added and if not, extra penalty is applied. Normal interactions would include:
 
 *    Tapping a train selects it and shows the path the train follows by highlighting it.
 *    Touch down + drag on a running train allows to change it's path by dragging a mouse (finger) along the stations it should visit.
+*     Tapping a station to place an announcement for travelers
+*     Tapping a line to cancel all runs, or install back and forth service up to the disruption
 
 ### Power-ups
 
@@ -71,19 +73,22 @@ It is proposed to aim for three different, point based indicators, for scoring.
 
 Thus, the player has to make trade-off decisions, balancing the score or maximizing one of the parameters. For experimenting and training purposes one could install a company board which might give an extra weight to one of the indicators for for publicity reasons.
 
-In addition a performance measure related to the schedule would be interesting. To measure this there must be an schedule implemented what can be realized as an additional module.
-* Size of impact : deviation from vehicle schedules
 
 ***
 ## Game prototype
 
-The course final version of this game is to consist of one to three different selectable maps with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behaviour and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
+The course final version of this game is to consist of one to three different selectable maps with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behavior and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
 
 But in order for the game to be commercialized the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
 ### Future additions
+A performance measure related to the schedule would be interesting. To measure this there must be an schedule implemented what can be realized as an additional module.
+* Size of impact : deviation from vehicle schedules
+
 The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. The controller is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in sub optimal decisions.
 
 Thus, the game could also explore the system more from the controller’s side. Normally, they sit in front of many screens with different information and relaying on voice communication with drivers and others.
+
+It might be also be made possible to call for extra (bus) transfer for the passengers if desired. 
 
 Moreover, controllers could also be putting new options they conceptualized to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
