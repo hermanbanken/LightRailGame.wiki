@@ -1,0 +1,44 @@
+# IN4302TU Building Serious Games
+## Light Rail Simulator Game Concept
+
+Tram controllers typically use procedure-based outdated guidebooks to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible and informed decisions on their own, the consequences of which could be conveniently foreseen.  
+It is believed, that a simple simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
+
+## Game overview
+
+In general the player will be faced with a tram network map, from a top-down view, on which there are trams moving along their designed tracks. Trams advance with a given speed and stop in designated places, appearing on and disappearing from the screen when reached the edge. Normal operation of those trams would require no attention from the player. But when a disturbance occurs, the player needs to make swift and right decisions to ensure smooth operations. The disturbances are divided into two groups: blockages and tramcar incidents, which further have several types, not yet fully established. First would block a certain part of the network from normal operation, while latter would affect only the situation in a particular tram. Initially, the disturbances could be:
+ 
+Blockages:
+*	Car (movable object) on tracks
+*	Tree (stationery object) on tracks
+*	Damaged power line
+*	Defective tram
+*	Collision
+*	Derailment
+*	Defective line switch
+
+Tramcar incidents:
+*	Drunken passenger
+*	Angry mob
+*	Woman in labour
+*	Passenger in distress
+*	Fire on board
+*	Air-gun firing at tram
+*	Stench on board
+ 
+It is expected, that one type of disturbance can eventually lead to another (e.g. too long waiting for a tram to move could result in passengers getting angry or fire on board, if not dealt with, would result in a defective tram and blockage). The difficulty of the game is to be adjusted by varying tram speed and number as well as the rate of random occurrences.
+
+### Gameplay
+ 
+In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points.
+
+### Power-ups
+
+### Scoring
+
+
+
+***
+Work in progress!
+
+(i) why your game fulfils the requirements (age, genre, duration, etc.)? (ii) what exactly you think will consist your game prototype of, and what needs to be done afterwards to get it fully up and running (i.e. make the definitive game). Think of hardware, décor, costs, licenses, etc. 
