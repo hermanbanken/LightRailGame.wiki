@@ -8,7 +8,7 @@ The game adequately fulfils given requirements of target players. Tram controlle
 
 ## Game overview
 
-In general the player will be faced with a tram network map, from a top-down view, on which there are trams moving along their designed tracks. Trams advance with a given speed and stop in designated places, appearing on and disappearing from the screen when reached the edge. Normal operation of those trams would require no attention from the player. But when a disturbance occurs, the player needs to make swift and right decisions to ensure smooth operations. The disturbances are divided into two groups: blockages and tramcar incidents, which further have several types, not yet fully established. First would block a certain part of the network from normal operation, while latter would affect only the situation in a particular tram. Initially, the disturbances could be:
+In general the player will be faced with a tram network map, from a top-down view, on which there are trams moving along their designed tracks. Trams advance with a given speed and stop in designated places, appearing on and disappearing from the screen when reached the edge. Normal operation of those trams would require no attention from the player. But when a disturbance occurs (and it does randomly but in short intervals), the player needs to make swift and right decisions to ensure smooth operations. The disturbances are divided into two groups: blockages and tramcar incidents, which further have several types, not yet fully established. First would block a certain part of the network from normal operation, while latter would affect only the situation in a particular tram. Initially, the disturbances could be:
  
 Blockages:
 *	Car (movable object) on tracks
@@ -37,8 +37,8 @@ A network of tracks, on which the trams move is to be a fictional one with eleme
 *    the tracks
 *    the normal lines (line 1, 2, 3, etc.) that ride according to some schedule, unknown and irrelevant to the player
 *    the stops where people get in/out
-*    (possible) depots where trains are stored at night and where drivers needs to go when their shift is over.
-
+*    tram crossings steered by traffic lights
+*    (possible) depots where trains are stored at night and where drivers needs to go when their shift is over
 
 ### Gameplay
  
@@ -49,12 +49,17 @@ As for tramcar incidents, the player needs to perform an action as soon as possi
 *    Tapping a train selects it and shows the path the train follows by highlighting it.
 *    Touch down + drag on a running train allows to change it's path by dragging a mouse (finger) along the stations it should visit.
 
-
 ### Power-ups
 
 Next to making decisions the player has a set of available power-ups that spice up the game. Although the full list and way of implementation is far from decided, some ideas already appeared on how to include this feature. They would be divided into automatic ones and other activated by the player. First would be score or speed multipliers, having effect for a given time and immediately dissipating. The ones activated by the player could add extra features for trams (like no-penalty ramming the obstacle, blowing up trams, possibly tram teleportation etc.)
 
 In the end, power-ups are to give metaphorical but fun relation to reality. In regular gameplay player makes realistic-like decisions that have probable consequences but adding power-ups adds imaginary and loose features, only to stimulate the player and increase the fun. Since score multipliers are added, power-ups are a necessary feature to increase competitiveness. 
+
+### Animation
+
+Animation is an important game element to make the game playable. Firstly, it consists of adding shapes and effects to the map elements as well as tram operations. Furthermore, should an event occur, there needs to be a clear and involving message passed and the same is needed for any actions, results and mishaps that might occur due to the player's choices (or lack of them). Appropriate sound effects are to be an integral part of the animation effects. 
+
+The main goals of the animation are to represent smooth system operation, involve the player with the disturbance, create a sense of urgency to solve problems and facilitate scoring mechanism, depicting the performance of the player.
 
 ### Scoring
 
@@ -63,11 +68,13 @@ It is proposed to include two different, point based indicators for scoring. One
 ***
 ## Game prototype
 
-The course final version of this game is to consist of one to three different maps
+The course final version of this game is to consist of one to three different selectable maps with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behaviour and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
 
-(ii) what exactly you think will consist your game prototype of, and what needs to be done afterwards to get it fully up and running (i.e. make the definitive game). Think of hardware, décor, costs, licenses, etc. 
+But in order for the game to be commercialised the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
 ### Future additions
 The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. That person is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in suboptimal decisions.
 
 Thus, the game could also explore the system more from the controller’s side. Normally, these they sit in front of many screens with different information and relaying on voice communication with drivers and others.
+
+Moreover, controllers could also be putting new options they conceptualised to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
