@@ -22,3 +22,5 @@ A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 [Animating Drawing of Lines](https://www.youtube.com/watch?v=Bqcu94VuVOI) - useful for animating the path of a tram to visualize the route 
 
 [Dynamic Scenes](http://answers.unity3d.com/questions/547496/how-do-i-dynamically-generate-scenes.html#answer-container-750266) - overwrite default drag-drop development style and create scene from code
+
+[Awesome Box destruction](https://www.youtube.com/watch?v=ox1ZPVaUDMA) - just awesome
