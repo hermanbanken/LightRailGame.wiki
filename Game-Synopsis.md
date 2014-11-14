@@ -64,19 +64,25 @@ The main goals of the animation are to represent smooth system operation, involv
 
 ### Scoring
 
->> Roger : I will allign this with recardo's input later on. 3 indicators recovery time, scale, size <<  
-It is proposed to include two different, point based indicators for scoring. One would be connected to the performance of the tram network, i.e. indirectly costs, smooth operations, successful dealing with blockages or incidents. The other would indicate passengers' utility, implicitly related to the waiting time, detour size, swift resolving of incidents etc. Ideally these two would be inversely correlated, meaning that scoring high on one would result in little or no gain in the other. Thus, the player is to make trade-off decisions, balancing the score or maximizing one of the parameters. 
+It is proposed to aim for three different, point based indicators, for scoring.
+* recovery time : how successful are you dealing with blockages
+* Scale of the impact : The extent to which lines were effected
+* Size of impact : additional travel time for passengers
+Thus, the player has to make trade-off decisions, balancing the score or maximizing one of the parameters. For experimenting and training purposes one could install a company board which might give an extra weight to one of the indicators for for publicity reasons.
+
+In addition a performance measure related to the schedule would be interesting. To measure this there must be an schedule implemented what can be realized as an additional module.
+* Size of impact : deviation from vehicle schedules
 
 ***
 ## Game prototype
 
 The course final version of this game is to consist of one to three different selectable maps with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behaviour and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
 
-But in order for the game to be commercialised the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
+But in order for the game to be commercialized the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
 ### Future additions
-The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. The controler is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in suboptimal decisions.
+The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. The controller is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in sub optimal decisions.
 
 Thus, the game could also explore the system more from the controller’s side. Normally, they sit in front of many screens with different information and relaying on voice communication with drivers and others.
 
-Moreover, controllers could also be putting new options they conceptualised to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
+Moreover, controllers could also be putting new options they conceptualized to make the game as a data collection tool. Then, new interesting and efficient solutions could be incorporated into the simulation making it even better by taking advantage of the player's experience.
