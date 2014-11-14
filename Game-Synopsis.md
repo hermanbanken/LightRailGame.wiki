@@ -64,6 +64,7 @@ The main goals of the animation are to represent smooth system operation, involv
 
 ### Scoring
 
+>> Roger : I will allign this with recardo's input later on. 3 indicators recovery time, scale, size <<  
 It is proposed to include two different, point based indicators for scoring. One would be connected to the performance of the tram network, i.e. indirectly costs, smooth operations, successful dealing with blockages or incidents. The other would indicate passengers' utility, implicitly related to the waiting time, detour size, swift resolving of incidents etc. Ideally these two would be inversely correlated, meaning that scoring high on one would result in little or no gain in the other. Thus, the player is to make trade-off decisions, balancing the score or maximizing one of the parameters. 
 
 ***
