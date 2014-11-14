@@ -74,7 +74,7 @@ The course final version of this game is to consist of one to three different se
 But in order for the game to be commercialised the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
 ### Future additions
-The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. That person is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in suboptimal decisions.
+The ability of a traffic controller to make decisions is constrained by the information he gets from different, intermediate sources. The controler is never on scene and never has full information, so if a crisis occurs, the lack of proper communication might result in suboptimal decisions.
 
 Thus, the game could also explore the system more from the controller’s side. Normally, these they sit in front of many screens with different information and relaying on voice communication with drivers and others.
 
