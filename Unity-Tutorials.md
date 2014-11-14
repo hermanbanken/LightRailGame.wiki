@@ -20,3 +20,5 @@ A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 [Road Path Tool](https://www.youtube.com/watch?v=giyqzAYtm3s) - essentially a less fancy version of Curvy and SuperSplines, designed for creating 'roads' (so also rail tracks).
 
 [Animating Drawing of Lines](https://www.youtube.com/watch?v=Bqcu94VuVOI) - useful for animating the path of a tram to visualize the route 
+
+[Dynamic Scenes](http://answers.unity3d.com/questions/547496/how-do-i-dynamically-generate-scenes.html#answer-container-750266) - overwrite default drag-drop development style and create scene from code
