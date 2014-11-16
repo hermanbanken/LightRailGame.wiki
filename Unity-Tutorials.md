@@ -26,3 +26,5 @@ A* library [arongranberg.com/astar/](http://arongranberg.com/astar/)
 [Awesome Box destruction](https://www.youtube.com/watch?v=ox1ZPVaUDMA) - just awesome
 
 [Train Crisis Unity Game](http://www.unitygamesbox.com/games/train-crisis-unity-3d.html)  -a very similar controller train traffic game !!!!!!!!
+
+[Curves & Splines](http://catlikecoding.com/unity/tutorials/curves-and-splines/) - how to create a spline editor in Unity, includes downloadable code.
