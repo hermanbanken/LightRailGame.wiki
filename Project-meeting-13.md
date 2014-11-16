@@ -17,7 +17,9 @@ No real time collaboration.
 @Roger : Set up google groups because a filter in gmail will also send a copy to yourself.
 
 **Game:**
+
 _Platform : _
+
 stand alone, single user interface with shared score table.
 _Interface : _
 Controller desk is no fun. Topdown view on the map leaves more options to make the game entertaining.
