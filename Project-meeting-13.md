@@ -20,7 +20,6 @@ Unity
 **Game:**
 
 _Platform:_
-
 stand alone, single user interface with shared score table.
 
 _Interface:_
