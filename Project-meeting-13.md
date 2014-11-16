@@ -22,25 +22,30 @@ _Platform : _
 
 stand alone, single user interface with shared score table.
 _Interface : _
+
 Controller desk is no fun. Topdown view on the map leaves more options to make the game entertaining.
 _Features:_
+
 realistic maps but no exact copy of an existing/known network. (network characteristics might also be more densely to make it fit one screen) 
 Tramline density : base set up and influenceable.
 adjustable kpi’s. Automatically by the game and by hand  by the player.
 graphical interface : Mouse and touch with the finger if touch devices attached.
 Powerups are to be used in disruption and solving but the existing solving solutions from the real world must always be recognizable.
 _1st playable:_
+
 smooth running trains
 stop\start trains
 rerouting
 
 **Task designation:**
+
 presentation : Roger \ Pawel
 Information gathering : Roger
 Disturbances & powerups : Pawel
 Ranking / measuring system : Roger
 
 **Agreements:**
+
 Friday :
 Stephan -  won’t attend meeting, maybe afterwards if needed and asked by app.
 Pawel  - Finishing Synopsys  planning
