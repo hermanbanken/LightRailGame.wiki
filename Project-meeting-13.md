@@ -33,6 +33,7 @@ _Features:_
 * adjustable kpi’s. Automatically by the game and by hand  by the player.
 * graphical interface : Mouse and touch with the finger if touch devices attached.
 * Powerups are to be used in disruption and solving but the existing solving solutions from the real world must always be recognizable.
+
 _1st playable:_
 
 smooth running trains
