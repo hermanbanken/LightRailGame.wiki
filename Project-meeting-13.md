@@ -22,9 +22,10 @@ Unity
 _Platform:_
 
 stand alone, single user interface with shared score table.
-_Interface:_
 
+_Interface:_
 Controller desk is no fun. Topdown view on the map leaves more options to make the game entertaining.
+
 _Features:_
 
 * realistic maps but no exact copy of an existing/known network. (network characteristics might also be more densely to make it fit one screen) 
