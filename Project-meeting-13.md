@@ -60,8 +60,8 @@ Monday :
 * Herman - Find out which technique to use for map representation. Graph, update system or ... 
 
 General :
-Intensive search for information about the real time world will not be performed by developers and designer. All found information needs to be documented because it is a foundation for decisions to be made in developing.
+* Intensive search for information about the real time world will not be performed by developers and designer. All found information needs to be documented because it is a foundation for decisions to be made in developing.
 
-**Denotations : **
+**Denotations:**
 
 We call it a lightrail game but it concerns all track guided vehicles not being a train. 
