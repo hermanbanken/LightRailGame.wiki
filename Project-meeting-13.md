@@ -36,16 +36,16 @@ _Features:_
 
 _1st playable:_
 
-smooth running trains
-stop\start trains
-rerouting
+* smooth running trains
+* stop\start trains
+* rerouting
 
 **Task designation:**
 
-presentation : Roger \ Pawel
-Information gathering : Roger
-Disturbances & powerups : Pawel
-Ranking / measuring system : Roger
+* presentation : Roger \ Pawel
+* Information gathering : Roger
+* Disturbances & powerups : Pawel
+* Ranking / measuring system : Roger
 
 **Agreements:**
 
