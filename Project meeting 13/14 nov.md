@@ -1,4 +1,4 @@
-**LRG Meeting Thursday 13/14-11-2014**
+**LRG projectgroup Thursday 13/14-11-2014**
 ***
 
 Notes of the meetings Thursday & Friday are combined.
