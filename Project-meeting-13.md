@@ -50,17 +50,18 @@ _1st playable:_
 **Agreements:**
 
 Friday :
-Stephan -  won’t attend meeting, maybe afterwards if needed and asked by app.
-Pawel  - Finishing Synopsys  planning
-Roger : Meeting Notes , Roger sends synopsys and planning to Macomi , cc Rafa.
-Herman & Yang  : sit together to dig Unity.
+* Stephan -  won’t attend meeting, maybe afterwards if needed and asked by app.
+* Pawel  - Finishing Synopsys  planning
+* Roger : Meeting Notes , Roger sends synopsys and planning to Macomi , cc Rafa.
+* Herman & Yang  : sit together to dig Unity.
 
 Monday :
-Stephan - First map design
-Herman - Find out which technique to use for map representation. Graph, update system or ... 
+* Stephan - First map design
+* Herman - Find out which technique to use for map representation. Graph, update system or ... 
 
 General :
 Intensive search for information about the real time world will not be performed by developers and designer. All found information needs to be documented because it is a foundation for decisions to be made in developing.
 
 **Denotations : **
+
 We call it a lightrail game but it concerns all track guided vehicles not being a train. 
