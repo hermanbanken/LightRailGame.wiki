@@ -1,6 +1,6 @@
 # Simulation game design specifications questionnaire
 
-Condensed version published in: Wenzler, I. (2008) Is your simulation game blue or green? In De Caluwe, L., Hofstede, G.J., Peters, V. (eds) Why do games work: In search of the active substance. Kluwer, Den Haag.
+Condensed version published in: Wenzler, I. (2008) _Is your simulation game blue or green?_ In De Caluwe, L., Hofstede, G.J., Peters, V. (eds) _Why do games work: In search of the active substance._ Kluwer, Den Haag.
 Copyright Ivo Wenzler for Accenture 2001-2012
 
 This document has been devised to depict the design choices made for the Light Rail Simulation game.
@@ -57,67 +57,67 @@ This document has been devised to depict the design choices made for the Light R
 
 13. How will the achievement of these objectives be measured, by whom, and when?
 
-
+    The achievement of the objectives is to be measured by the management of HTM, who is to determine the performance and compare it to historic (current) typical results of handling disruption. It is recommended that the evaluation process takes place several months after the transition process in order to exclude temporary decrease of performance of traffic controllers due to the transition
 
 14. Are there any other (besides objectives) success criteria against which the simulation game will be measured? If yes, what are they and how will the measurement be done?
 
-
+    Success is can only be measures in the real world environment. In game objectives are only to help indicate the performance, it might happen that a player is very good at making up solutions (his real job task) but bad at implementing them in the game (not his task). As the game is played on operational level, this discrepancy needs to be kept in mind.
 
 15. Who is the client person responsible for evaluating the success of the simulation game?
 
-
+   It is unknown who is to be responsible for such evaluation.
 
 16. What are the stakeholder agendas in relation to the objectives and how do they manifest themselves?
 
-
+    HTM management is concerned about both reputation and possible costs of handling disruptions. It is expected, that they would require the traffic controllers to solve problems by maximizing both indicators, which might often not be possible. Traffic controllers might show some reluctance towards taking more responsibility (basing on procedures required little of that). Finally, Macomi's agenda is to show their usefulness and possibly establish a long-term business relationship between companies.
 
 17. What are the potential barriers (risks) for delivering the expected benefits: a) behavioural; b) procedural; c) technological; and/or d) organizational?
 
-
+    The expected risks are rather behavioural. It is possible that the transition process from procedure guidebooks to making decisions might be difficult and there could be a temporary decrease of traffic controller's performance due to the transition. Since procedures are to be less strictly followed, there is risk that some individual solutions might be worse than procedure based. There are no visible technological or organisational risks.
 
 18. What is the nature of the underlying model we need to develop as the basis for a simulation game: a) qualitative; b) quantitative; or c) combination of qualitative and quantitative (to what extent)?
 
-
+    The underlying model is to be quantitative in order to allow for instant consequences prediction and quantitative result evaluation.
 
 19. Which model of reality will be the basis for development of the simulation game: a) present (existing) reality; b) future (desired) reality; or c) transition from the existing to desired reality?
 
-
+    The future model of reality, in which the controllers are making decisions of their own, is a base for development. 
 
 20. How is that model of reality to be treated during the run of the simulation game: a) as the only reality; b) as a framework for development of alternative realities; or c) other?
 
-
+   The model is to be treated as a framework for development of alternative scenarios, that are not part of the game, but could be viable solutions to treat real-life operations disruptions.
 
 21. How will the main elements of reality be brought into the simulation game: a) by designers during the development process; b) by participants prior to the run; or c) by participants during the run?
 
-
+    All the reality elements are brought to the game by the designers during the development process.
 
 22. How many different business scenarios should be played out during the run and how will they be introduced into the simulation game run?
 
-
+   A game run should consist of several runs, in which the difficulty and network map vary. There should be at least three runs and there is no preference towards their maximum number (that should be determined by facilitators and time constraints)
 
 23. What is the right level of detail (level of complexity) for these scenarios?
 
-
+    The level of details depends on the employed network map, thus it can vary considerably. Complexity (difficulty) also increases with speed, rate of random occurrences and number of controlled trams. 
 
 24. What is the nature of the story being told by a simulation game: a) it is based on the realistic representation of actual reality; b) it is based on a metaphor that to a large extent differs from the reality of the issue; or c) it is based on the mix of a reality and a metaphor (what should be real and what should be a metaphor)?
 
-
+   The story of the game is based on a mix of reality and metaphor. Given map and basic set of choices on handling disturbances are reality-like while power-ups are abstract to increase the playability and fun.
 
 25. What will be the abstraction level of the simulation game: a) high level of abstraction (simulation of basic concepts); b) medium level of abstraction (simulation of key relationships); or c) low level of abstraction (simulation of actual processes)?
 
-
+   The abstraction level is going to be medium-low. No great attention is put towards replicability of results and proper simulation qualities. Yet, since all measures are quantitative and the game is to stimulate problem solving in the real system, intermediate degree of reality has to be applied.  
 
 26. What are the specific solutions or messages to be communicated to participants?
 
-
+   Players should be told, that their role is to intervene in case of disruptions and solve them as best as they can, based on the available set of actions in the game. List of possible actions should be given and an indication that there will possibly be some trade-offs between tram and passenger utility.
 
 27. How should these messages be communicated: a) implicitly; b) explicitly?
 
-
+  All communication with players should be explicit.
 
 28. Is the storyline presented from a holistic (objective) or a segmented (subjective) point of view?
 
-
+    The storyline is presented from a subjective point of view, as every traffic controller has his own part of the network, that he is responsible for and is to solve problems that occur. The game does not explore the overall performance of the HTM tram system, nor does it use the actual tram track layout of the Hague area.
 
 ## B. Participants
 
@@ -135,7 +135,7 @@ This document has been devised to depict the design choices made for the Light R
 
 32. What is the minimum and maximum size of the group playing at the same time and place?
 
-The minimum number of players is one and there is no game-related limit on the maximum number.
+    The minimum number of players is one and there is no game-related limit on the maximum number.
 
 33. Are the same participants expected to participate more than once?
 
