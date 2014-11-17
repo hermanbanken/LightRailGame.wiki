@@ -9,15 +9,15 @@ This document has been devised to depict the design choices made for the Light R
 
 01. What is a current name for the simulation game initiative?
  
-   TUtram Sim
+   TRAMsport Sim
 
 02. Who is the client?
 
-    Macomi B.V. working on a tram simulator for HTM
+    Macomi B.V. working on a light rail simulator for HTM
 
 03. What is a problem or opportunity that is driving the need for this initiative?
 
-    To solve disruptions of tram operations, tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions. A transition process towards them making more flexible decisions is desired to improve their decision-making skill and overall performance.
+    To solve disruptions of tram operations, tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions. A transition process towards them making more flexible decisions is desired to improve their decision-making skill and overall performance. Controllers, having played the game, are to become more agile, inventive and critical.
 
 04. To what extent is this problem or opportunity well recognized and understood by all key stakeholders and is there a shared commitment to action?
 
@@ -33,27 +33,27 @@ This document has been devised to depict the design choices made for the Light R
 
 07. Why should we use a simulation game to address this problem or opportunity?
 
-   In order to evaluate the consequences of one's choices a mechanism calculating and displaying situation after a decision was made is needed. An immediate feedback, with scoring mechanism is best suited by a game  with simulation elements.
+   In order to evaluate the consequences of one's choices, a mechanism calculating and displaying situation after a decision was made is needed. An immediate feedback, with scoring mechanism is best suited by a game  with simulation elements.
 
 08. What is the larger context within which the simulation game will take place?
 
-
+The game is to be one of many exercises during workshops and trainings for traffic controllers. It is to be more entertaining and more loosely connected to the training in comparison to other activities. Having completed the training, the game is to be made available to every participant to play whenever they want.
 
 09. Who is the client person that took the ownership over addressing or resolving this problem or acting on this opportunity?
 
-
+Macomi representatives Corné and Ricardo are contact person's for the design team. No interaction with HTM is expected.
 
 10. What is the primary purpose of the intervention: a) creation of insight, understanding, or knowledge; or b) transfer of knowledge, skills or behaviours?
 
-
+The primary intention of this game is to create insight into handling disruptions of tram operations. Secondary goal would be to enable skill creation on how to deal with the issues.
 
 11. What is the value proposition of the simulation game (who will be benefiting, how much, when, and how are the benefits to be realized)?
 
-
+HTM is to benefit from improved handling of disruptions by better addressing the needs of their passengers. Moreover, more insightful decisions by the traffic controllers, could potentially decrease costs of such occurrences. However, it would be difficult to quantify the possible benefits as well as their timespan. In order to realize them, allowing the traffic controllers to deviate from procedures is vital.
 
 12. What are the specific objectives to be achieved: a) increased level of awareness or insight into a particular issue; b) increased level and quality of explicit knowledge about something; c) increased level in mastering a particular skill; d) measurable change in behaviour; e) quality of the decisions resulting from the simulation game; or f) other?
 
-
+The objective to be achieved is to increase the level of insight into handling disruptions by traffic controllers of the light rail system. That insight is then used to improve the quality of decisions on how to handle such events.
 
 13. How will the achievement of these objectives be measured, by whom, and when?
 
