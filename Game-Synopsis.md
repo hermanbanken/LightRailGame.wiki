@@ -2,7 +2,7 @@
 ## Light Rail Simulator Game Concept
 
 Tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions, to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible decisions, the consequences of which are instantly provided in the game itself.  
-It is believed, that a stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve the desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with a high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
+It is believed, that a stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve the desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with a high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with a mouse, having in mind a possible transfer.
 
 The game adequately fulfils given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate pro activity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
 
@@ -28,8 +28,10 @@ Tramcar incidents:
 *	Fire on board
 *	Air-gun firing at tram
 *	Stench on board
- 
-It is expected, that one type of disturbance can eventually lead to another (e.g. too long waiting for a tram to move could result in passengers getting angry or fire on board, if not dealt with, would result in a defective tram and blockage). The difficulty of the game is to be adjusted by varying tram speed and number as well as the rate of random occurrences.
+
+Tramcar incidents, might have various results and are introduced to vary the gameplay. It is believed, that in case when a tram driver does not know how to handle certain situation, he will contact traffic controller to help him make a decision. Doing so is translated into the game. Thus e.g. having a drunken passenger in a tram should result in asking that person to leave on the next station and be awarded with extra points. No or too late action would result in negative score but there would be no impact on other trams. On the other hand, a stench inside a tram should result in letting the passengers out as soon as possible, which could lead to an disturbance, depending on the current position of the tram.
+
+It is expected, that one type of disturbance can eventually lead to another (e.g. too long waiting for a tram to move could result in passengers getting angry or fire on board, if not dealt with, would result in a defective tram and blockage). The difficulty of the game is to be adjusted by varying tram speed and number as well as the rate of random occurrences. Ideally, for multiple levels of the game, various scenarios could be prepared next to a free-play version as conceptualised now to fully take advantage of the training capability of the game. However, making the game purely level based is not desired as it is expected that sense of achievement having completed the game would discourage the participants from playing any further.
 
 ## Map
 
@@ -41,9 +43,13 @@ A network of tracks, on which the trams move is to be a fictional one with eleme
 *    tram crossings
 *    (possible) depots where trains are stored at night and where drivers needs to go when their shift is over
 
+A map is an essential part of the system, which needs to be perceived as a probable representation of a real system by experienced professionals within the field. To fulfil the client's requirements, the map needs to be proportional in terms of distances between tracks, tram lines and consecutive stops, tram to track size relation and leaving space to include animation of roads and buildings.
+
 ### Gameplay
  
 In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to become resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram has a chance (but no certainty) of ramming the blockage, resulting in penalty points. Normally, the tram is stopped just before the blockage. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. 
+
+Another ascending timer is to be added when a blockage or incident occurs to indicate the performance (with reaction time) of a player. This one is to indicate the elapsed time to the player and cannot be confused with the descending one, given to allow the player for better planning of rerouteing.
 
 As for tramcar incidents, the player needs to perform an action as soon as possible since its occurrence. A small amount of points is to be decreased in time intervals until the issue is resolved. If is, points for dealing with it are added and if not, extra penalty is applied. Normal interactions would include:
 
