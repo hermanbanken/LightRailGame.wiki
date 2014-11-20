@@ -4,7 +4,7 @@
 Tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions, to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible decisions, the consequences of which are instantly provided in the game itself.  
 It is believed, that a stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve the desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with a high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with mouse, having in mind a possible transfer.
 
-The game adequately fulfills given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate pro activity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
+The game adequately fulfils given requirements of target players. Tram controllers are mostly middle-aged and the gender plays no role. Game could be played anytime, for very varied duration, depending on the available time (as little as 5 minutes or as long as several hours if chosen to). Skill and hands-on approach is chosen to stimulate pro activity and avoid boredom. Performing a lot of actions is given to make it lively and entertaining.
 
 ## Game overview
 
@@ -23,7 +23,7 @@ Blockages:
 Tramcar incidents:
 *	Drunken passenger
 *	Angry mob
-*	Woman in labor
+*	Woman in labour
 *	Passenger in distress
 *	Fire on board
 *	Air-gun firing at tram
@@ -43,13 +43,13 @@ A network of tracks, on which the trams move is to be a fictional one with eleme
 
 ### Gameplay
  
-In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to be resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram rams the blockage, resulting in penalty points. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. 
+In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to become resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram has a chance (but no certainty) of ramming the blockage, resulting in penalty points. Normally, the tram is stopped just before the blockage. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. 
 
 As for tramcar incidents, the player needs to perform an action as soon as possible since its occurrence. A small amount of points is to be decreased in time intervals until the issue is resolved. If is, points for dealing with it are added and if not, extra penalty is applied. Normal interactions would include:
 
 *    Tapping a train selects it and shows the path the train follows by highlighting it.
 *    Touch down + drag on a running train allows to change it's path by dragging a mouse (finger) along the stations it should visit.
-*     Tapping a station to place an announcement for travelers
+*     Tapping a station to place an announcement for travellers
 *     Tapping a line to cancel all runs, or install back and forth service up to the disruption
 
 ### Power-ups
@@ -77,7 +77,7 @@ Thus, the player has to make trade-off decisions, balancing the score or maximiz
 ***
 ## Game prototype
 
-The course final version of this game is to consist of one to three different maps to choose from, with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behavior and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
+The course final version of this game is to consist of one to three different maps to choose from, with a running simulation engine and multiple options of disturbances and power-ups. Since the player actions make the game fun and entertaining, much greater attention is to be put to them, rather than to the simulation engine. Thus, unrealistic behaviour and simulation shortcomings are expected. Furthermore, for each employed action, there is going to be an appropriate, funny and entertaining animation with sound effects. 
 
 But in order for the game to be commercialized the commissioners would need to purchase the license of the Unity platform, as the developing team is using a free version, constraining such use. Moreover, significant costs for staff work hours to improve the game need (make new levels, new disturbances, solutions or power-ups, as well as further animation) to be kept in mind, before reaching the market stage. No additional hardware costs are expected. 
 
