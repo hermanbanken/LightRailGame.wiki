@@ -1,5 +1,5 @@
 1.  Tram incidents:
-They are  common inconveniences that occur in a particular tram only. It is to add variety to the game so that there is something except blockages. They might affect the situation outside of this particular tram if no swift action is taken and depending on the type of the incident.
+They are  common inconveniences that occur in a particular tram only. It is to add variety to the game so that there is something nwxt to blockages. They might affect the situation outside of this particular tram if no swift action is taken and depending on the type of the incident.
 
 2. Difficulty:
 The point you are making could probably be done with scenario's but that is not what we intend to implement in the DEMO because it would require detailed information from the HTM controller room and a lot of work in terms of design and testing. We are also concerned, that one person having completed all the scenarios would stop playing, having achieved everything. That's why we intend to stick to random occurrences in a free-play mode.
