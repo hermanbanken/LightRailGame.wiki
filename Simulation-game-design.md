@@ -81,15 +81,15 @@ This document has been devised to depict the design choices made for the Light R
 
 18. What is the nature of the underlying model we need to develop as the basis for a simulation game: a) qualitative; b) quantitative; or c) combination of qualitative and quantitative (to what extent)?
 
-    The underlying model is to be quantitative in order to allow for instant consequences prediction and quantitative result evaluation.
+    The underlying model is to be quantitative in order to allow for instant consequence predictions and quantitative result evaluation.
 
 19. Which model of reality will be the basis for development of the simulation game: a) present (existing) reality; b) future (desired) reality; or c) transition from the existing to desired reality?
 
-    The future model of reality, in which the controllers are making decisions of their own, is a base for development. 
+    The future model of reality, in which the controllers are making decisions of their own, is the base for development. 
 
 20. How is that model of reality to be treated during the run of the simulation game: a) as the only reality; b) as a framework for development of alternative realities; or c) other?
 
-   The model is to be treated as a framework for development of alternative scenarios, that are not part of the game, but could be viable solutions to treat real-life operations disruptions.
+   The model is to be treated as a framework for developmening alternative scenarios, that are not part of the game, but could be viable solutions in real-life operations.
 
 21. How will the main elements of reality be brought into the simulation game: a) by designers during the development process; b) by participants prior to the run; or c) by participants during the run?
 
@@ -98,6 +98,8 @@ This document has been devised to depict the design choices made for the Light R
 22. How many different business scenarios should be played out during the run and how will they be introduced into the simulation game run?
 
    A game run should consist of several runs, in which the difficulty and network map vary. There should be at least three runs and there is no preference towards their maximum number (that should be determined by facilitators and time constraints)
+
+> group opinion??<
 
 23. What is the right level of detail (level of complexity) for these scenarios?
 
