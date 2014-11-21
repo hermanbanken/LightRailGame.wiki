@@ -9,7 +9,7 @@ We introduced the timer to indicate how long it will take a solvage solution to 
 
 4. Travellers:
 Like you stated in the introduction we also think the introdcution of travelars would create more allignment and therefore we seek a posibility to introduce an indicator in the early devellopment of the game.
-We like to add some score to the travelars utulity. We hope to be able to calculate a kpi on station delay which me can be used as indicator for travelars inconveniance
+We like to add some score to the travelars utulity. We hope to be able to calculate a kpi on station delay which me can be used as indicator for travelars inconveniance but have not planned to implement a simulation.
 
 5. Future work:
 Good to hear that you agree on our interpretaion that the communication is a mayor  issue. We have great expectations for the posssibilities and currently discussing what can be done with this item.
