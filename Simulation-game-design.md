@@ -115,7 +115,7 @@ This document has been devised to depict the design choices made for the Light R
 
 26. What are the specific solutions or messages to be communicated to participants?
 
-   Players should be told, that their role is to intervene in case of disruptions and solve them as best as they can, based on the available set of actions in the game. List of possible actions should be given and an indication that there will possibly be some trade-offs between tram and passenger utility.
+   Players should be told, that their role is to intervene in case of disruptions and solve them the best they can, based on the available set of actions in the game. A list of possible actions should be given and an indication that there possibly will be some trade-offs between tram and passenger utility.
 
 27. How should these messages be communicated: a) implicitly; b) explicitly?
 
