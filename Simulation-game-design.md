@@ -22,10 +22,10 @@ This document has been devised to depict the design choices made for the Light R
 04. To what extent is this problem or opportunity well recognized and understood by all key stakeholders and is there a shared commitment to action?
 
     The problem is well recognised by Macomi and the management of HTM. Both parties have strong desire to enable a transition process towards more optimal solution. Yet, it is unknown whether there is any such desire of tram controllers themselves. It is possible, that the change could be enforced on them as the given game is to be played during workshops and trainings.
-
+> the management of HTM needs to be convinced that a game may make the difference<
 05. What are the key business issues that have to be addressed or resolved with this initiative?
 
-    By employing students to create a demonstration game, Macomi is expecting to gain competitive edge and better convince HTM of their choices and simulation tool usefulness. 
+    By employing students to create a demonstration game, Macomi is expecting to gain competitive edge and will be better able to convince HTM of their choices and simulation tool usefulness. 
 
 06. What are the boundaries (scope) of the problem or opportunity (how deep into the organization and how broad in terms of the business environment)?
 
@@ -33,15 +33,17 @@ This document has been devised to depict the design choices made for the Light R
 
 07. Why should we use a simulation game to address this problem or opportunity?
 
-   In order to evaluate the consequences of one's choices, a mechanism calculating and displaying situation after a decision was made is needed. An immediate feedback, with scoring mechanism is best suited by a game  with simulation elements.
+   In order to evaluate the consequences of one's choices, a mechanism calculating and displaying the situation after a decision was made is needed. An immediate feedback, with scoring mechanism is best suited by a game  with simulation elements.
 
 08. What is the larger context within which the simulation game will take place?
 
     The game is to be one of many exercises during workshops and trainings for traffic controllers. It is to be more entertaining and more loosely connected to the training in comparison to other activities. Having completed the training, the game is to be made available to every participant to play whenever they want.
+> the game part could also be played by collegues from administrative departments so they get a better understanding of the controlers job and maybe even give them inventive feedback during newyears gatherings <
 
 09. Who is the client person that took the ownership over addressing or resolving this problem or acting on this opportunity?
 
     Macomi representatives Corné and Ricardo are contact person's for the design team. No interaction with HTM is expected.
+> testing ??<
 
 10. What is the primary purpose of the intervention: a) creation of insight, understanding, or knowledge; or b) transfer of knowledge, skills or behaviours?
 
@@ -49,7 +51,7 @@ This document has been devised to depict the design choices made for the Light R
 
 11. What is the value proposition of the simulation game (who will be benefiting, how much, when, and how are the benefits to be realized)?
 
-    HTM is to benefit from improved handling of disruptions by better addressing the needs of their passengers. Moreover, more insightful decisions by the traffic controllers, could potentially decrease costs of such occurrences. However, it would be difficult to quantify the possible benefits as well as their timespan. In order to realize them, allowing the traffic controllers to deviate from procedures is vital.
+    HTM is to benefit from improved handling of disruptions and thus better addressing the needs of their passengers. Moreover, more insightful decisions by the traffic controllers, could potentially decrease costs of such occurrences. However, it would be difficult to quantify the possible benefits as well as their timespan. In order to realize them, allowing the traffic controllers to deviate from procedures is vital.
 
 12. What are the specific objectives to be achieved: a) increased level of awareness or insight into a particular issue; b) increased level and quality of explicit knowledge about something; c) increased level in mastering a particular skill; d) measurable change in behaviour; e) quality of the decisions resulting from the simulation game; or f) other?
 
@@ -57,19 +59,21 @@ This document has been devised to depict the design choices made for the Light R
 
 13. How will the achievement of these objectives be measured, by whom, and when?
 
-    The achievement of the objectives is to be measured by the management of HTM, who is to determine the performance and compare it to historic (current) typical results of handling disruption. It is recommended that the evaluation process takes place several months after the transition process in order to exclude temporary decrease of performance of traffic controllers due to the transition
+    The achievement of the objectives is to be measured by the management of HTM, who is to determine the performance and compare it to historic (current) typical results of handling disruptions. It is recommended that the evaluation process takes place several months after the transition process in order to exclude temporary decrease of performance of traffic controllers due to the transition.
 
 14. Are there any other (besides objectives) success criteria against which the simulation game will be measured? If yes, what are they and how will the measurement be done?
 
-    Success is can only be measures in the real world environment. In game objectives are only to help indicate the performance, it might happen that a player is very good at making up solutions (his real job task) but bad at implementing them in the game (not his task). As the game is played on operational level, this discrepancy needs to be kept in mind.
+    Success can only be measured in the real world environment. In game objectives are only to help indicate the performance, it might happen that a player is very good at making up solutions (his real job task) but bad at implementing them in the game (not his task). As the game is played on operational level, this discrepancy needs to be kept in mind.
+> maybe the introduction of the game might improve the coorperation between controlers which could be measured buy a personal questionair. <
 
 15. Who is the client person responsible for evaluating the success of the simulation game?
 
    It is unknown who is to be responsible for such evaluation.
+> For now I would say Corne who's convinced that it is a sellable solution to HTM <
 
 16. What are the stakeholder agendas in relation to the objectives and how do they manifest themselves?
 
-    HTM management is concerned about both reputation and possible costs of handling disruptions. It is expected, that they would require the traffic controllers to solve problems by maximizing both indicators, which might often not be possible. Traffic controllers might show some reluctance towards taking more responsibility (basing on procedures required little of that). Finally, Macomi's agenda is to show their usefulness and possibly establish a long-term business relationship between companies.
+    HTM management is concerned about both reputation and possible costs of handling disruptions. It is expected, that they would require the traffic controllers to solve problems by maximizing both indicators, which might often not be possible. Traffic controllers might show some reluctance towards taking more responsibility (basing on procedures require little of that). Finally, Macomi's agenda is to show their usefulness and possibly establish a long-term business relationship between companies.
 
 17. What are the potential barriers (risks) for delivering the expected benefits: a) behavioural; b) procedural; c) technological; and/or d) organizational?
 
