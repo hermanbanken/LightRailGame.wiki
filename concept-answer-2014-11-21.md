@@ -1,15 +1,14 @@
 1.  Tram incidents:
-They are  allday inconveniances to manhood that occur in a tram. It is adding veriaty to the game and a start in direction of communications issue, spicing up the funlevel. Not solving these problems swiftly can influence traveling time because one has to wait for an ambulance ore inderectly because the waiting tram is a blockage. 
+They are  common inconveniences that occur in a particular tram only. It is to add variety to the game so that there is something except blockages. They might affect the situation outside of this particular tram if no swift action is taken and depending on the type of the incident.
 
 2. Difficulty:
-The point you are makeking could probably be done with scenario's but that is not what we intend to implement in the DEMO because it requere's detailed information from the HTM controler room. That's why we intend to stick to random occurences. First next step might be combined occurences.
+The point you are making could probably be done with scenario's but that is not what we intend to implement in the DEMO because it would require detailed information from the HTM controller room and a lot of work in terms of design and testing. We are also concerned, that one person having completed all the scenarios would stop playing, having achieved everything. That's why we intend to stick to random occurrences in a free-play mode.
 
 3. Gameplay: 
-We introduced the timer to indicate how long it will take a solvage solution to be completed. Your suggestion however fits nicely into our discussion how to build up the score and will probably come in very handy.
+We introduced the timer to indicate how long it will take a to get rid of an issue, so that the player could plan the rerouteing. Your suggestion however fits nicely into our discussion how to build up the score and will probably come in very handy, next to the descending blockage timer.
 
 4. Travellers:
-Like you stated in the introduction we also think the introdcution of travelars would create more allignment and therefore we seek a posibility to introduce an indicator in the early devellopment of the game.
-We like to add some score to the travelars utulity. We hope to be able to calculate a kpi on station delay which me can be used as indicator for travelars inconveniance but have not planned to implement a simulation.
+Like you stated in the introduction we also think the introduction of travellers would create more alignment but we were misunderstood. Unfortunately, we are not planning to simulate travellers. Yet, we like to add some score to indicate travellers utility. We hope to be able to include a kpi on station delay (or missing a station due to route change) which then could be understood as indicator for travellers inconvenience.
 
 5. Future work:
-Good to hear that you agree on our interpretaion that the communication is a mayor  issue. We have great expectations for the posssibilities and currently discussing what can be done with this item.
+Good to hear that you agree on our interpretation that the communication is a mayor  issue. We have great expectations for the possibilities and currently discussing what can be done with this item.
