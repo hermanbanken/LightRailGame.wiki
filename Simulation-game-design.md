@@ -160,6 +160,7 @@ This document has been devised to depict the design choices made for the Light R
 36. What is the nature of the organizational and individual culture of the players: a) homogeneous; or b) heterogeneous? How would this culture manifest itself in relation to the simulation game
 
     The culture of players is expected to be rather homogeneous, as they all have the same profession and work in the same geographical district. 
+> although the procedure based work might cover up that in fact there are individual differences that will lead to friction when the realtime disiscion model is to be implemented.<
 
 37. How would this culture manifest itself in relation to the simulation game?
 
@@ -169,7 +170,7 @@ This document has been devised to depict the design choices made for the Light R
 
 38. What is the expected duration of the simulation game run?
  
-    The whole run of a simulation game is to be around half an hour with extra 5 minutes of set-up time and another 15 minutes for debriefing.
+    The whole run of a simulation game is to be around 30 minutes with extra 5 minutes of set-up time and another 15 minutes for debriefing.
 
 39. Is the duration to be fixed or should it be flexible and to what extent?
 
@@ -202,6 +203,7 @@ This document has been devised to depict the design choices made for the Light R
 46. Who are the facilitators and do they require some specific skills or knowledge (if yes how will they be trained or enabled)?
 
     Facilitation would ideally be done by the colleagues of participants who would steer the discussion on what the play brought. No special skills are needed and the facilitation is required only to set up devices and evaluate afterwards, not during the run.
+> The facilitator should be familiar with the game so he knows how to interpret game outcomes in the discussion <
 
 47. Who will communicate and discuss the relevance of what has been learned during the simulation game run: a) participants; b) facilitators; c) management; or d) other?
 
@@ -213,7 +215,8 @@ This document has been devised to depict the design choices made for the Light R
 
 49. What is the nature of the simulation game run process: a) sequential (there is a single iteration from beginning to the end); or b) number of nested iterations (e.g. playing five years, each with four quarterly cycles)?
 
-    There whole game run is to contain several iterations (runs) varying in starting setup and difficulty, independent in performance evaluation from each other. A single iteration is to be stand-alone, played for several minutes and having no relation to the real system time.
+    There whole game run is to contain several iterations (runs) varying in starting setup and difficulty, independent in performance evaluation from each other. A single iteration is to be stand-alone, played for several minutes and having no relation to the real system time. 
+> group discussion on several itterations??<
 
 50. What is the nature of the style of the simulation game: a) based on group dynamic processes; b) based on intellectual processes; c) based on physical processes; d) based on resource flows; e) based on information flows; or f) other?
 
