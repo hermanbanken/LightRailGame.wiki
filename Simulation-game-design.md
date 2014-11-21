@@ -22,7 +22,7 @@ This document has been devised to depict the design choices made for the Light R
 04. To what extent is this problem or opportunity well recognized and understood by all key stakeholders and is there a shared commitment to action?
 
     The problem is well recognised by Macomi and the management of HTM. Both parties have strong desire to enable a transition process towards more optimal solution. Yet, it is unknown whether there is any such desire of tram controllers themselves. It is possible, that the change could be enforced on them as the given game is to be played during workshops and trainings.
-> the management of HTM needs to be convinced that a game may make the difference<
+
 05. What are the key business issues that have to be addressed or resolved with this initiative?
 
     By employing students to create a demonstration game, Macomi is expecting to gain competitive edge and will be better able to convince HTM of their choices and simulation tool usefulness. 
@@ -38,13 +38,11 @@ This document has been devised to depict the design choices made for the Light R
 08. What is the larger context within which the simulation game will take place?
 
     The game is to be one of many exercises during workshops and trainings for traffic controllers. It is to be more entertaining and more loosely connected to the training in comparison to other activities. Having completed the training, the game is to be made available to every participant to play whenever they want.
-> the game part could also be played by collegues from administrative departments so they get a better understanding of the controlers job and maybe even give them inventive feedback during newyears gatherings <
-> see point 29<
+The game could also be played by colleagues from other departments so they get a better understanding of the controllers job (and its importance) and maybe even give them feedback in the future
 
 09. Who is the client person that took the ownership over addressing or resolving this problem or acting on this opportunity?
 
-    Macomi representatives Corné and Ricardo are contact person's for the design team. No interaction with HTM is expected.
-> testing ??<
+    Macomi representatives Corné and Ricardo are contact person's for the design team. If possible, a user test could be scheduled with HTM representatives nearing final stage of the development.
 
 10. What is the primary purpose of the intervention: a) creation of insight, understanding, or knowledge; or b) transfer of knowledge, skills or behaviours?
 
@@ -64,13 +62,11 @@ This document has been devised to depict the design choices made for the Light R
 
 14. Are there any other (besides objectives) success criteria against which the simulation game will be measured? If yes, what are they and how will the measurement be done?
 
-    Success can only be measured in the real world environment. In game objectives are only to help indicate the performance, it might happen that a player is very good at making up solutions (his real job task) but bad at implementing them in the game (not his task). As the game is played on operational level, this discrepancy needs to be kept in mind.
-> maybe the introduction of the game might improve the coorperation between controlers which could be measured buy a personal questionair. <
+    Success can only be measured in the real world environment. In game objectives are only to help indicate the performance, it might happen that a player is very good at making up solutions (his real job task) but bad at implementing them in the game (not his task). As the game is played on operational level, this discrepancy needs to be kept in mind. Possibly playing the game could improve the cooperation between controllers.
 
 15. Who is the client person responsible for evaluating the success of the simulation game?
 
-   It is unknown who is to be responsible for such evaluation.
-> For now I would say Corne who's convinced that it is a sellable solution to HTM <
+   It is unknown who is to be responsible for such evaluation within HTM. Macomi needs to deem the game acceptable to present it to HTM in the first place.
 
 16. What are the stakeholder agendas in relation to the objectives and how do they manifest themselves?
 
@@ -90,7 +86,7 @@ This document has been devised to depict the design choices made for the Light R
 
 20. How is that model of reality to be treated during the run of the simulation game: a) as the only reality; b) as a framework for development of alternative realities; or c) other?
 
-   The model is to be treated as a framework for developmening alternative scenarios, that are not part of the game, but could be viable solutions in real-life operations.
+    The model is to be treated as a framework for development of alternative scenarios, that are not part of the game, but could be viable solutions to treat real-life operations disruptions.
 
 21. How will the main elements of reality be brought into the simulation game: a) by designers during the development process; b) by participants prior to the run; or c) by participants during the run?
 
@@ -98,13 +94,11 @@ This document has been devised to depict the design choices made for the Light R
 
 22. How many different business scenarios should be played out during the run and how will they be introduced into the simulation game run?
 
-   A game run should consist of several runs, in which the difficulty and network map vary. There should be at least three runs and there is no preference towards their maximum number (that should be determined by facilitators and time constraints)
-
-> group opinion??<
+   A game run should consist of several runs, in which the difficulty and network map vary. There should be at least three runs and there is no preference towards their maximum number (that should be determined by facilitators and time constraints).
 
 23. What is the right level of detail (level of complexity) for these scenarios?
 
-    The level of details depends on the employed network map, thus it can vary considerably. Complexity (difficulty) also increases with speed, rate of random occurrences and number of controlled trams. 
+    The level of details depends on the employed network map, thus it can vary considerably. Complexity (difficulty) also increases with speed, (possibly) rate of random occurrences and number of controlled trams. 
 
 24. What is the nature of the story being told by a simulation game: a) it is based on the realistic representation of actual reality; b) it is based on a metaphor that to a large extent differs from the reality of the issue; or c) it is based on the mix of a reality and a metaphor (what should be real and what should be a metaphor)?
 
@@ -130,7 +124,7 @@ This document has been devised to depict the design choices made for the Light R
 
 29. Who will be the participants and what are their roles and responsibilities within the organization: a) operational level; b) managerial level; c) executive level; or d) mixture of levels?
 
-    Participants will be players from operational level, specifically tram controllers of the light rail system of HTM. > see point 08 <
+    Participants will be players from operational level, specifically tram controllers of the light rail system of HTM. Possibly, employees from other departments could benefit from the training as well.
 
 30. What is the expected number of participants or users of this simulation game?
 
@@ -142,12 +136,11 @@ This document has been devised to depict the design choices made for the Light R
 
 32. What is the minimum and maximum size of the group playing at the same time and place?
 
-    The minimum number of players is one and there is no game-related limit on the maximum number.
-> it i sa standalone game so 1 is min and max.<
+    The minimum number of players is one and there is no game-related limit on the maximum number. There can only be a single player per device.
 
 33. Are the same participants expected to participate more than once?
 
-    > group discussion??< No, the participants are expected to participate only once. But they are welcomed to return to the game for entertainments reasons after the training run.
+    No, the participants are expected to participate only once. But they are welcomed to return to the game for entertainments reasons after the training run.
 
 34. What is the primary motivation for taking part in a simulation game: a) participation is mandatory; or b) participation is voluntary?
 
@@ -160,7 +153,6 @@ This document has been devised to depict the design choices made for the Light R
 36. What is the nature of the organizational and individual culture of the players: a) homogeneous; or b) heterogeneous? How would this culture manifest itself in relation to the simulation game
 
     The culture of players is expected to be rather homogeneous, as they all have the same profession and work in the same geographical district. 
-> although the procedure based work might cover up that in fact there are individual differences that will lead to friction when the realtime disiscion model is to be implemented.<
 
 37. How would this culture manifest itself in relation to the simulation game?
 
@@ -202,8 +194,7 @@ This document has been devised to depict the design choices made for the Light R
 
 46. Who are the facilitators and do they require some specific skills or knowledge (if yes how will they be trained or enabled)?
 
-    Facilitation would ideally be done by the colleagues of participants who would steer the discussion on what the play brought. No special skills are needed and the facilitation is required only to set up devices and evaluate afterwards, not during the run.
-> The facilitator should be familiar with the game so he knows how to interpret game outcomes in the discussion <
+    Facilitation would ideally be done by the colleagues of participants who would steer the discussion on what the play brought. No special skills are needed and the facilitation is required only to set up devices and evaluate afterwards, not during the run. The facilitator should be familiar with the game so he knows how to interpret game outcomes in the discussion.
 
 47. Who will communicate and discuss the relevance of what has been learned during the simulation game run: a) participants; b) facilitators; c) management; or d) other?
 
@@ -215,8 +206,7 @@ This document has been devised to depict the design choices made for the Light R
 
 49. What is the nature of the simulation game run process: a) sequential (there is a single iteration from beginning to the end); or b) number of nested iterations (e.g. playing five years, each with four quarterly cycles)?
 
-    There whole game run is to contain several iterations (runs) varying in starting setup and difficulty, independent in performance evaluation from each other. A single iteration is to be stand-alone, played for several minutes and having no relation to the real system time. 
-> group discussion on several itterations??<
+    The whole game run is to contain several iterations (runs) varying in starting setup and difficulty, independent in performance evaluation from each other. A single iteration is to be stand-alone, played for several minutes and having no relation to the real system time. 
 
 50. What is the nature of the style of the simulation game: a) based on group dynamic processes; b) based on intellectual processes; c) based on physical processes; d) based on resource flows; e) based on information flows; or f) other?
 
