@@ -39,6 +39,7 @@ This document has been devised to depict the design choices made for the Light R
 
     The game is to be one of many exercises during workshops and trainings for traffic controllers. It is to be more entertaining and more loosely connected to the training in comparison to other activities. Having completed the training, the game is to be made available to every participant to play whenever they want.
 > the game part could also be played by collegues from administrative departments so they get a better understanding of the controlers job and maybe even give them inventive feedback during newyears gatherings <
+> see point 29<
 
 09. Who is the client person that took the ownership over addressing or resolving this problem or acting on this opportunity?
 
@@ -123,13 +124,13 @@ This document has been devised to depict the design choices made for the Light R
 
 28. Is the storyline presented from a holistic (objective) or a segmented (subjective) point of view?
 
-    The storyline is presented from a subjective point of view, as every traffic controller has his own part of the network, that he is responsible for and is to solve problems that occur. The game does not explore the overall performance of the HTM tram system, nor does it use the actual tram track layout of the Hague area.
+    The storyline is presented from a subjective point of view. Every traffic controller has his own part of the network where he is responsible for solving problems that occur. The game does not explore the overall performance of the HTM tram system, nor does it use the actual tram track layout of the Hague area.
 
 ## B. Participants
 
 29. Who will be the participants and what are their roles and responsibilities within the organization: a) operational level; b) managerial level; c) executive level; or d) mixture of levels?
 
-    Participants will be players from operational level, specifically tram controllers of the light rail system of HTM
+    Participants will be players from operational level, specifically tram controllers of the light rail system of HTM. > see point 08 <
 
 30. What is the expected number of participants or users of this simulation game?
 
@@ -142,10 +143,11 @@ This document has been devised to depict the design choices made for the Light R
 32. What is the minimum and maximum size of the group playing at the same time and place?
 
     The minimum number of players is one and there is no game-related limit on the maximum number.
+> it i sa standalone game so 1 is min and max.<
 
 33. Are the same participants expected to participate more than once?
 
-    No, the participants are expected to participate only once. But they are welcomed to return to the game for entertainments reasons after the training run.
+    > group discussion??< No, the participants are expected to participate only once. But they are welcomed to return to the game for entertainments reasons after the training run.
 
 34. What is the primary motivation for taking part in a simulation game: a) participation is mandatory; or b) participation is voluntary?
 
