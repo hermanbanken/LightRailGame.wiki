@@ -6,7 +6,7 @@ The people that will play our Light Rail Game will be the operators of HTM. They
 ## 
 
 ## Requirements
-The main goal is to create a game for tram traffic controllers, which stimulates creativity in dealing with disruptions, while being fun and engaging. To do so, some existing options and performance indicates need to be modelled in our game, for the game to be realistic, and for it to be used in trainings from Macomi to HTM.
+The main goal is to create a game for tram traffic controllers, which stimulates creativity in dealing with disruptions, while being fun and engaging. To do so, some existing options and performance indicators need to be modelled in our game, for the game to be realistic, and for it to be used in trainings from Macomi to HTM.
 
 ### User actions
 When a disruption occurs, the operators currently lookup what the required action is for a specific situation. Those actions mainly consists of the following sub-actions:
