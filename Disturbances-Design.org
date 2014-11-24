@@ -26,20 +26,20 @@ A list of possible correct actions for different blockages is presented below.
 |Call for maintenance crew|80%|60min||
 |Provide towing|100%|30min|Permanent speed reduction|
 
-- Defective tram
+- Defective tram (happens only to trams on the map or depots)
 |Action|Probability of Success|Time Needed|Notes|
 |---+---+-----|
 |Call for maintenance crew|90%|45min||
 |Tow it with another tram|90%|15min|Requires two trams. /Slightly unrealistic/ |
 |Call for towing|100%|45min||
 
-- Collision
+- Collision (happens only to trams on the map)
 |Action|Probability of Success|Time Needed|Notes|
 |---+---+-----|
 |Call for emergency services|100%|90min||
 |Ask tram driver to request passage|20%|10min|Works only for minor collisions|
 
-- Derailment
+- Derailment (happens only to trams on the map)
 |Action|Probability of Success|Time Needed|Notes|
 |---+---+-----|
 |Call for crane service|95%|90min||
@@ -56,6 +56,26 @@ A list of possible correct actions for different blockages is presented below.
 |---+---+-----|
 |Call for maintenance service|100%|30min||
 |Ask drivers to proceed carefully|100%|5min|Permanently reduce speed in the section. Requires a tram before the blockage|
-|Ask for police assistance in traffic management|50%|20min|
+|Ask for police assistance in traffic management|50%|20min||
+
+- Driver unavailable (only in depot)
+|Action|Probability of Success|Time Needed|Notes|
+|---+---+-----|
+|Call for additional driver|80%|30min|Extra cost|
+|Cancel tram|100%|10min|Resulting in points penalty|
+
+If the next tram does not stop before the blockage and rams into it, the situation escalates. Next to significant penalty points there are other consequences listed below:
+|Blockage|Primary Result (chance)|Secondary Result (chance)|Notes|
+|---+---+-----|
+|Car (movable object) on tracks|Derailment (50%)|Collision (50%)|Depending on severity|
+|Tree (stationery object) on tracks|Derailment (70%)|Collision (30%)|Depending on severity|
+|Damaged power line|Derailment (75%)|Defective tram (25%)||
+|Defective tram|Derailment (90%)| Collision(10%)||
+|Collision|Derailment (90%)| Collision (10%)||
+|Derailment|Derailment (90%)| Collision (10%)||
+|Defective line switch| Derailment (100%)|-||
+|Traffic lights failure|Collision (50%)|No consequences (50%)||
+
+Note that tram ramming another tram in front of it is always treated as tram running into a defective tram and it is not possible to ram into a tram in a depot.
 
 * Tramcar incidents
