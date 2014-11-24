@@ -49,7 +49,7 @@ A map is an essential part of the system, which needs to be perceived as a proba
  
 In order to resolve the issues and gain points the player has to make decisions how to deal with them. Once an action on the blockage is performed, a timer appears, indicating the remaining time for the issue to become resolved. Then, the player needs to decide what to do with incoming trams, whether to make them wait or reroute. If no action is performed, the tram has a chance (but no certainty) of ramming the blockage, resulting in penalty points. Normally, the tram is stopped just before the blockage. One might also need to call for an appropriate assistance or make sure the tram behind is not going to crash into the stopped one ahead. If a tram breaks down, the player has to decide whether to repair it or to tow it away for repairs. 
 
-Another ascending timer is to be added when a blockage or incident occurs to indicate the performance (with reaction time) of a player. This one is to indicate the elapsed time to the player and cannot be confused with the descending one, given to allow the player for better planning of rerouteing.
+Another timer, which is ascending, is to be added when a blockage or incident occurs to indicate the performance (with reaction time) of a player. This one is to indicate the elapsed time to the player and cannot be confused with the descending one, given to allow the player for better planning of rerouteing.
 
 As for tramcar incidents, the player needs to perform an action as soon as possible since its occurrence. A small amount of points is to be decreased in time intervals until the issue is resolved. If is, points for dealing with it are added and if not, extra penalty is applied. Normal interactions would include:
 
