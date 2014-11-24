@@ -6,6 +6,8 @@
 
 [Design questionnaire](Simulation-game-design)
 
+[Test Plan](Test-plan)
+
 [Game Name](Game-name)
 
 **Meetings**
