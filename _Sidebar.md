@@ -2,7 +2,7 @@
 
 [Timeline](Timeline)
 
-[Game Synopsis](Game-synopsis)
+[Game Synopsis](Game-Synopsis)
 
 [Design questionnaire](Simulation-game-design)
 
