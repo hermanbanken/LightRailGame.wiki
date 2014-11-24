@@ -4,4 +4,4 @@ The overall plan is as follows:
 
 The detailed assignments for each team member are:
 
-[![Individual timelines](https://cloud.githubusercontent.com/assets/9654634/5038772/ed336dcc-6b94-11e4-960a-c59667b23806.png)](https://cloud.githubusercontent.com/assets/9654634/5038772/ed336dcc-6b94-11e4-960a-c59667b23806.png)
+[![Individual timelines](https://github.com/hermanbanken/LightRailGame/blob/wiki-images/personal-schedule.png)
