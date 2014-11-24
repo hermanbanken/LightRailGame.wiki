@@ -62,7 +62,7 @@ Next, there are the requirements that the game should be fun and engaging. This 
 >    
 > If you have any further remarks on how you experienced the game or if you have any suggestions, please leave them below:
 >    
-> - TextArea here - 
+> $ TextArea here $ 
 
 # Test planning
 
