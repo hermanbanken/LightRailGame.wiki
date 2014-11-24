@@ -1,5 +1,5 @@
 # IN4302TU Building Serious Games
-## Light Rail Simulator Game Concept
+## Light Rail Simulator Game - Design Document
 
 Tram controllers typically use procedure-based guidebooks, often resulting in sub-optimal decisions, to solve disruptions of tram operations. A game is to be created to support a transition process towards them making more flexible decisions, the consequences of which are instantly provided in the game itself.  
 It is believed, that a stand-alone simulation game with arcade elements, in which the player will make operational decisions about tram movements, will achieve the desired effect best. That is incorporating effortless learning with entertainment, eventually making the player crave for more. The game is to be played in a single-player mode with a high-score list, which could be shared and compared among different players. At first the game is to be developed for a PC with a proper screen size, but if a viable panning/zooming capabilities are added, it could be developed for mobile devices (i.e. tablets). Thus, all controls are at first to be done with a mouse, having in mind a possible transfer.
