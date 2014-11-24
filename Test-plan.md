@@ -19,7 +19,7 @@ When a disruption occurs, the operators currently lookup what the required actio
 For the game to be realistic those actions should be available. Besides these actions other actions are also allowed if this stimulates the creativity or makes the game more fun.
 
 ### Performance indicators
-For the scoring in the game Macomi suggested the following KPI's:
+For the scoring in the game the following KPI's will be used:
    
 - Recovery time until the normal situation
 - Scale of the impact (The extent to which lines where effected)
