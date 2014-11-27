@@ -95,7 +95,7 @@ Tramcar incidents are limited only to the trams and are introduced to increase t
 -    Woman in labour
 |Action|Notes|
 |---+---+-----|
-|Call an ambulance|
+|Call an ambulance||
 
 -    Passengers in distress
 |Action|Notes|
@@ -124,7 +124,7 @@ If the right action is not performed and the one hour limit reached the situatio
 |Drunken passenger|Passengers in distress (70%)|Angry mob (30%)||
 |Angry mob|Passengers in distress (40%)|Defective tram (60%)|Depending on severity|
 |Woman in labour|Passengers in distress (100%)|-||
-|Passengers in distress|Angry mob (100%)|Repeating cycle of losing points|
+|Passengers in distress|Angry mob (100%)||Repeating cycle of losing points|
 |Fire on board|Passengers in distress (50%)| Defective tram (50%)||
 |Air-gun firing at tram|Passengers in distress (90%)| Angry mob (10%)||
 |Stench on board| Passengers in distress (70%)|Angry mob (30%)||
