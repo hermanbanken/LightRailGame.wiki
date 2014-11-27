@@ -79,3 +79,54 @@ If the next tram does not stop before the blockage and rams into it, the situati
 Note that tram ramming another tram in front of it is always treated as tram running into a defective tram and it is not possible to ram into a tram in a depot.
 
 * Tramcar incidents
+
+Tramcar incidents are limited only to the trams and are introduced to increase the variety in the game, so that the players do not continue to face the same problems all the time. They are, nevertheless, of lower importance than the blockages. Incidents occur randomly throughout the game and need to be dealt with as soon as possible. If a correct action is chosen by the player, it is awarded by extra points. If an wrong action is chosen, the player can repeat his choice after 5min without a direct penalty. However, if the situation is not resolved after an hour, it may escalate into a bigger problem. Yet, if it is solved before that, there is no impact on tram operations and the player is awarded with extra points. Below, a set of possible tramcar incidents is shown, along with correct advices of the traffic controller to deal with the problem are shown:
+
+-    Drunken passenger
+|Action|Notes|
+|---+---+-----|
+|Stop the tram and ask to leave|One needs to restart the tram manually|
+
+-    Angry mob
+|Action|Notes|
+|---+---+-----|
+|Call the police||
+
+-    Woman in labour
+|Action|Notes|
+|---+---+-----|
+|Call an ambulance|
+
+-    Passengers in distress
+|Action|Notes|
+|---+---+-----|
+|Calm them down||
+
+-    Fire on board
+|Action|Notes|
+|---+---+-----|
+|Extinguish it with a hand extinguisher||
+
+-    Air-gun firing at tram
+|Action|Notes|
+|---+---+-----|
+|Call the police||
+
+-    Stench on board
+|Action|Notes|
+|---+---+-----|
+|Ventilate the tram||
+
+If the right action is not performed and the one hour limit reached the situation has always 50% chances of escalating into something serious. On top of that, there is always a score penalty for not dealing with the issue. Below, a table of possible consequences of not solving certain tramcar issues is shown. It is not limited to tramcar incidents but also includes blockages.
+
+|Incident|Primary Result (chance)|Secondary Result (chance)|Notes|
+|---+---+-----|
+|Drunken passenger|Passengers in distress (70%)|Angry mob (30%)||
+|Angry mob|Passengers in distress (40%)|Defective tram (60%)|Depending on severity|
+|Woman in labour|Passengers in distress (100%)|-||
+|Passengers in distress|Angry mob (100%)|Repeating cycle of losing points|
+|Fire on board|Passengers in distress (50%)| Defective tram (50%)||
+|Air-gun firing at tram|Passengers in distress (90%)| Angry mob (10%)||
+|Stench on board| Passengers in distress (70%)|Angry mob (30%)||
+
+It should be noted, that the "Angry mob" incident is considered most severe and not dealing with it is punished with the highest point penalty.
