@@ -1,5 +1,7 @@
-From this design we start implementing the following:  
-Blokkages : Car, switch, derailment, defective tram.  
+From this design we start implementing the following:
+  
+Blokkages : Car, switch, derailment, defective tram.
+
 Incidents : Woman in labour, angry mob
 
 * Blockages Design
