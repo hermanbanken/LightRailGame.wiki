@@ -3,7 +3,7 @@
 ## The first map:
 - 3 lines
 - stations
-- reroute posibbility
+- reroute posibility
 
 ## Disturbances:
 ### Blokkages : 
