@@ -1,3 +1,7 @@
+From this design we start implementing the following:
+Blokkages : Car, switch, derailment, defective tram.
+Incidents : Woman in labour, angry mob
+
 * Blockages Design
 Track disturbances occur randomly in the game resulting in a tram track being blocked in a single location. At this instant, an ascending timer appears to indicate the elapsed time since the start, as an information for the player, also used for scoring purposes. It is to create a sense of urgency for the player and allow him to easily compare handling similar disturbances during gameplay. 
 When a blockage appears the player needs to perform an action on it and possibly on the trams nearing it. If a tram is not stopped before the blockage by the player there is a small (5%) chance of it ramming the obstacle (or the tram ahead of it), resulting in penalty points. Otherwise it will stop on its own just before the obstacle. When an action on the blockage is performed, another, this time descending timer appears, indicating the time until the issue is resolved. However, some of the possible actions to perform have only a chance of success and take shorter time, other are certain but require more time. Moreover, the player is presented with other options, not suitable for this obstruction but still possible to choose from. In this case the timer also appears but when it has counted down, the blockage remains in place (similarly for right actions which were unsuccessful). There are no restrictions on how many times can a certain action be tried on the blockage.
