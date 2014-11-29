@@ -1,13 +1,15 @@
 # Development decisions
 
+During development we start to implement a basic set for the first plyable marked by 1-. 
+
 ## The first map:
-- 3 lines
-- stations
-- reroute posibility
+1- minimum of 3 lines
+1- stations
+1- reroute posibility
 
 ## Disturbances:
 ### Blokkages : 
-- Car
+1- Car
 - Switch
 - Derailment
 - Defective tram
@@ -17,15 +19,15 @@
 - Angry mob
 
 ##Actions
-- tow car
-- communications sign (for stations)
+1- Tow car
+- Communications sign (for stations)
 - Repair crew HTM for switch
 - Crane
 - Ambulance
 - Police (car?)
 
 ##measurements:
-Generaly the stations an a specific line will be visited in a regular schedual. (every # minutes)
+1- Generaly the stations an a specific line will be visited in a regular schedual. (every # minutes)
 This means they can detect if a tram is to late. If so the disruption timer is set on. If all stations are cleared the disruption timer is stopped.
 
 
