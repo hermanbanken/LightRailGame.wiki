@@ -3,9 +3,9 @@
 During development we start to implement a basic set for the first plyable marked by 1-. 
 
 ## The first map:
-1- minimum of 3 lines
-1- stations
-1- reroute posibility
+1- minimum of 3 lines  
+1- stations  
+1- reroute posibility  
 
 ## Disturbances:
 ### Blokkages : 
