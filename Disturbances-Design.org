@@ -8,6 +8,9 @@ Incidents : Woman in labour, angry mob
 Track disturbances occur randomly in the game resulting in a tram track being blocked in a single location. At this instant, an ascending timer appears to indicate the elapsed time since the start, as an information for the player, also used for scoring purposes. It is to create a sense of urgency for the player and allow him to easily compare handling similar disturbances during gameplay. 
 When a blockage appears the player needs to perform an action on it and possibly on the trams nearing it. If a tram is not stopped before the blockage by the player there is a small (5%) chance of it ramming the obstacle (or the tram ahead of it), resulting in penalty points. Otherwise it will stop on its own just before the obstacle. When an action on the blockage is performed, another, this time descending timer appears, indicating the time until the issue is resolved. However, some of the possible actions to perform have only a chance of success and take shorter time, other are certain but require more time. Moreover, the player is presented with other options, not suitable for this obstruction but still possible to choose from. In this case the timer also appears but when it has counted down, the blockage remains in place (similarly for right actions which were unsuccessful). There are no restrictions on how many times can a certain action be tried on the blockage.
 Whenever a player clicks on a blockage or a tram the game pauses until he chooses an action (or cancels). Trams can be stopped at any time and restarted as well, providing there is no blockage right ahead. When an issue is resolved, the trams will not proceed on their own, they need to receive a ‘go’ from the traffic controller (player). A desirable solution for blockage is rerouteing trams approaching the obstacle. Each of the trams needs to be rerouted manually and their paths can be different. Any affected by a blockage tram, should additionally be contacted to inform the passengers about the inconvenience. Providing information to unaffected trams yields penalty points due to confusion. 
+Basic blockage structure:
+
+[[https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/Blockage.png]]
 
 A list of possible correct actions for different blockages is presented below.
 
@@ -82,11 +85,17 @@ If the next tram does not stop before the blockage and rams into it, the situati
 |Defective line switch| Derailment (100%)|-||
 |Traffic lights failure|Collision (50%)|No consequences (50%)||
 
-Note that tram ramming another tram in front of it is always treated as tram running into a defective tram and it is not possible to ram into a tram in a depot.
+Note that tram ramming another tram in front of it is always treated as tram running into a defective tram and it is not possible to ram into a tram in a depot. 
+
+[[https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/Ramming.png]]
 
 * Tramcar incidents
 
-Tramcar incidents are limited only to the trams and are introduced to increase the variety in the game, so that the players do not continue to face the same problems all the time. They are, nevertheless, of lower importance than the blockages. Incidents occur randomly throughout the game and need to be dealt with as soon as possible. If a correct action is chosen by the player, it is awarded by extra points. If an wrong action is chosen, the player can repeat his choice after 5min without a direct penalty. However, if the situation is not resolved after an hour, it may escalate into a bigger problem. Yet, if it is solved before that, there is no impact on tram operations and the player is awarded with extra points. Below, a set of possible tramcar incidents is shown, along with correct advices of the traffic controller to deal with the problem are shown:
+Tramcar incidents are limited only to the trams and are introduced to increase the variety in the game, so that the players do not continue to face the same problems all the time. They are, nevertheless, of lower importance than the blockages. Incidents occur randomly throughout the game and need to be dealt with as soon as possible. If a correct action is chosen by the player, it is awarded by extra points. If an wrong action is chosen, the player can repeat his choice after 5min without a direct penalty. However, if the situation is not resolved after an hour, it may escalate into a bigger problem. Yet, if it is solved before that, there is no impact on tram operations and the player is awarded with extra points.
+
+[[https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/Incident.png]]
+
+ Below, a set of possible tramcar incidents is shown, along with correct advices of the traffic controller to deal with the problem are shown:
 
 -    Drunken passenger
 |Action|Notes|
@@ -124,6 +133,8 @@ Tramcar incidents are limited only to the trams and are introduced to increase t
 |Ventilate the tram||
 
 If the right action is not performed and the one hour limit reached the situation has always 50% chances of escalating into something serious. On top of that, there is always a score penalty for not dealing with the issue. Below, a table of possible consequences of not solving certain tramcar issues is shown. It is not limited to tramcar incidents but also includes blockages.
+
+[[https://raw.githubusercontent.com/hermanbanken/LightRailGame/wiki-images/Unresolved_incident.png]]
 
 |Incident|Primary Result (chance)|Secondary Result (chance)|Notes|
 |---+---+-----|
