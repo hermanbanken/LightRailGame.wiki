@@ -1,6 +1,6 @@
 From this design we start implementing the following:
   
-Blokkages : Car, switch, derailment, defective tram.
+Blockages : Car, switch, derailment, defective tram.
 
 Incidents : Woman in labour, angry mob
 
@@ -136,3 +136,12 @@ If the right action is not performed and the one hour limit reached the situatio
 |Stench on board| Passengers in distress (70%)|Angry mob (30%)||
 
 It should be noted, that the "Angry mob" incident is considered most severe and not dealing with it is punished with the highest point penalty.
+
+* Rerouteing and tram stops
+
+At any given point in the game the player is able to change the route of a single tram. If multiple tram paths are to be altered, the player needs to do this manually for each of them. There are no predetermined consequences of altering tram paths.
+Tram stops, however, need to be visited every given fixed period of time. Regular setting without disturbances has predefined tram routes that fulfil that requirement but altering routes can complicate that. The player needs to make sure that all stops are visited within that given time and if not, he is will start losing point for every real-time second when the stop is not visited after the period from last visited tram has passed.
+
+** Travel information
+
+Informing travellers of possible delays or difficulties is a vital part of every traffic controller's job. After all, it is all about the passengers. Thus, in case of a blockage and rerouteing the player needs to choose affected stations and perform "Inform passengers" action that is the same for all blockages. The challenge is to only perform this action on affected stations, since choosing wrong one results in travellers' utility score penalty, bigger than the added points for selecting the right one.
