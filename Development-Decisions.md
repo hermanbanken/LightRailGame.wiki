@@ -11,7 +11,7 @@ Buttons: <game manipulation >, help, pause, quit
 1- Instruction screen (help) with explanation about the game and controls.
 Buttons : OK
 
-- High score historical.
+- High score historical.  
 Buttons : OK
 
 ## The first map:
