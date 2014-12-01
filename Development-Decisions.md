@@ -22,7 +22,7 @@ Buttons : OK
 ## Disturbances:
 ### Blockages : 
 1- Car
-- Switch
+- Switch defect
 - Derailment
 - Defective tram
 
@@ -33,15 +33,19 @@ Buttons : OK
 ##Actions  
 If the player is initiating an action the game is frozen until he conforms his or her choice.
 
-1- Stop / start tram
-1- Re-route tram 
-If re-routing is started the path will automatically be completed upto the next descicion crossing.   
 1- Tow car
+- Blow the horn
 - Communications sign (for stations)
 - Repair crew HTM for switch
 - Crane
 - Ambulance
 - Police (car?)
+
+##Tram manipulation
+1- Stop / start tram
+1- Re-route tram 
+If re-routing is started the path will automatically be completed upto the next descicion crossing.   
+
 
 ##measurements:
 1- Generally the stations an a specific line will be visited in a regular schedule. (every # minutes)
