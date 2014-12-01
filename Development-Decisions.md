@@ -1,5 +1,15 @@
 # Development decisions
 
+## screens
+Start up screen.
+Buttons : go, quit, help 
+
+Main screen, consisting the playing field
+Buttons: <game manipulation >, help, pause, quit  
+
+Instruction screen (help) with explanation about the game and controls.
+Buttons : OK
+
 During development we start to implement a basic set for the first plyable marked by 1-. 
 
 ## The first map:
@@ -18,7 +28,9 @@ During development we start to implement a basic set for the first plyable marke
 - Woman in labour
 - Angry mob
 
-##Actions
+##Actions  
+If the player is initiating an action the game is frozen until he conforms his or her choice.
+
 1- Tow car
 - Communications sign (for stations)
 - Repair crew HTM for switch
@@ -37,5 +49,4 @@ Generaly the disruption is to be seen with a action button which the player can 
 - Action button;
 - Every action results in a icon with a descending timer;
 - A central ascending timer.
-
 
