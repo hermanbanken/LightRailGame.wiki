@@ -41,9 +41,9 @@ If the player is initiating an action the game is frozen until he conforms his o
 - Ambulance
 - Police (car?)
 
-##Tram manipulation
-1- Stop / start tram
-1- Re-route tram 
+##Tram manipulation  
+1- Stop / start tram  
+1- Re-route tram  
 If re-routing is started the path will automatically be completed upto the next descicion crossing.   
 
 
