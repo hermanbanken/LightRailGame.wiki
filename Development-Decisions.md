@@ -8,7 +8,7 @@ Buttons : go, quit, help , high score
 1- Main screen, consisting the playing field
 Buttons: <game manipulation >, help, pause, quit  
 
-1- Instruction screen (help) with explanation about the game and controls.
+1- Instruction screen (help) with explanation about the game and controls.  
 Buttons : OK
 
 - High score historical.  
