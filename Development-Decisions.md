@@ -2,10 +2,10 @@
 During development we start to implement a basic set for the first playable marked by 1-. 
 
 ## screens
-1- Start up screen.
+1- Start up screen.  
 Buttons : go, quit, help , high score
 
-1- Main screen, consisting the playing field
+1- Main screen, consisting the playing field.  
 Buttons: <game manipulation >, help, pause, quit  
 
 1- Instruction screen (help) with explanation about the game and controls.  
