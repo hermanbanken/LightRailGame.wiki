@@ -8,6 +8,7 @@
 - [Game Synopsis](Game-Synopsis)
 - [Design questionnaire](Simulation-game-design)
 - [Test Plan](Test-plan)
+- [Test Plan First Playable](Test-plan-first-playable)
 - [Disturbance Design](Disturbances-design)
 - [Development Decisions] (Development-Decisions)
 
