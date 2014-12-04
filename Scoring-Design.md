@@ -26,7 +26,7 @@ if stop
  ++impactcounter  
 if re-route  
   ++impactcounter   
-<eg re-route is 2++>   
+### eg re-route is 2++   
 
 
 Question:
