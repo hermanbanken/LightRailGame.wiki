@@ -10,6 +10,7 @@
 - [Test Plan](Test-plan)
 - [Test Plan First Playable](Test-plan-first-playable)
 - [Disturbance Design](Disturbances-design)
+- [Scoring Design] (Scoring Design) 
 - [Development Decisions] (Development-Decisions)
 
 **Meetings**
