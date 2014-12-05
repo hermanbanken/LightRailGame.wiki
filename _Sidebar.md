@@ -9,6 +9,7 @@
 - [Design questionnaire](Simulation-game-design)
 - [Test Plan](Test-plan)
 - [Test Plan First Playable](Test-plan-first-playable)
+- [First Playable Instructions](First-playable-overview)
 - [Disturbance Design](Disturbances-design)
 - [Scoring Design] (Scoring Design) 
 - [Development Decisions] (Development-Decisions)
