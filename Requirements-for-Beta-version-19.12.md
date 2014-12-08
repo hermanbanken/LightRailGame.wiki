@@ -22,7 +22,7 @@ This is a list of needed improvements of the first playable that together will r
 
 ### Map
 - Prepare new versions (1-3) with help of actual CAD drawings. Determine number of trams and their routes
-- Implement traffic lights
+- Implement traffic lights and switches
 - Add tram stops
 - Add background image
 - Add nice track mesh
