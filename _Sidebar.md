@@ -4,6 +4,8 @@
 
 [Game Name](Game-name)
 
+[Beta Version Requirements](Requirements-for-Beta-version-19.12)
+
 **Design Documents**
 - [Game Synopsis](Game-Synopsis)
 - [Design questionnaire](Simulation-game-design)
