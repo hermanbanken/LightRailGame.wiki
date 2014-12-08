@@ -14,6 +14,7 @@
 - [First Playable Instructions](First-playable-overview)
 - [Disturbance Design](Disturbances-design)
 - [Scoring Design] (Scoring Design) 
+- [Power-ups Design](Power-ups-design)
 - [Development Decisions] (Development-Decisions)
 
 **Meetings**
