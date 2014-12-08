@@ -1,31 +1,31 @@
 Delay timer:   
- Run if delaycounter > 0
+ >Run if delaycounter > 0
 
 Disruption timer:  
-  Run if disruptcounter > 0
+  >Run if disruptcounter > 0
 
 impactcounter:  
-  show state always
+  >show state always
 
 Disruption:  
 if disruption  
-  ++disruptcounter  
+>  ++disruptcounter  
 if solved  
-   --disruptcounter  
+>   --disruptcounter  
 
 
 node / station  
    If schedule not met  
-      ++ delaycounter  
-      ++ impactcounter  
+>      ++ delaycounter  
+>      ++ impactcounter  
    if schedule met  
-      -- delay counter        
+>      -- delay counter        
 
 Tram:   
 if stop  
- ++impactcounter  
+>  ++impactcounter  
 if re-route  
-  ++impactcounter   
+>  ++impactcounter   
 ### eg re-route is 2++   
 
 
