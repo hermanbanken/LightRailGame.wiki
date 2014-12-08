@@ -12,8 +12,9 @@ This is a list of needed improvements of the first playable that together will r
 ### Engine
 - Add panning and zooming
 - Implement scoring and power-ups
-- Smart disturbance/incidents occurrence
+- Collision detection
 - Implement some of the designed incidents
+- Finish disturbance implementation
 - Make sure the trams stop at stations and before traffic lights
 - Implement varying difficulty
 - Find a smart way of disturbance occurrence and vary their severity. Make sure the situation is solvable but not boring
@@ -31,6 +32,8 @@ This is a list of needed improvements of the first playable that together will r
 - Include menus, instructions, buttons etc. and make sure they are working well.
 - Find a nice way to store and display high score. 
 - Incorporate feedback from testing 
+- Design nice pop-up menus
+- Make sure tram does not collide with buttons
 
 # Other
 Apart from getting a new version of the game working several side jobs need to be carried out.
