@@ -23,8 +23,8 @@ node / station
 
 Tram:   
 if stop  
->  ++impactcounter  
-if re-route  
+>  ++impactcounter    
+ if re-route  
 >  ++impactcounter   
 ### eg re-route is 2++   
 
