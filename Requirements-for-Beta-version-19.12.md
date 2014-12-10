@@ -34,6 +34,7 @@ This is a list of needed improvements of the first playable that together will r
 - Incorporate feedback from testing 
 - Design nice pop-up menus
 - Make sure tram does not collide with buttons
+- Settle for a name
 
 # Other
 Apart from getting a new version of the game working several side jobs need to be carried out.
