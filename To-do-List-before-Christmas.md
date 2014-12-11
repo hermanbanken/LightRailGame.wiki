@@ -13,10 +13,9 @@
 * allow Pawel to put trams in
 
 **Pawel:**
-create new maps
+* create new maps
 
 **Rogier:**
 * scoring design
-
 
 
