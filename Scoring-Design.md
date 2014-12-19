@@ -31,4 +31,4 @@ Incident / blockage resolved +/+ 10
 
 __________________________________________________________________________
 
-The design is sent by email to all group members.
+The design is sent by email to all group members december 12th.
