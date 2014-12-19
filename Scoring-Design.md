@@ -1,6 +1,6 @@
 #Score mechanism LRG-beta
 
-There are 4 scoring fields:
+There are 4 scoring fields:  
 PT : Problem timer - refers to the fact that there is a disturbance  
 DT : Delay timer - refers to schedules not met  
 IC : Impact counter - refers to the scale of the issues  
