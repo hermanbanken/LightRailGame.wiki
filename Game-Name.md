@@ -12,3 +12,5 @@ So:
 - Helpful Tram Manager
 
 - Tramcident
+- Tram Operator
+- OperatorPRO
