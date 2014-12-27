@@ -3,14 +3,14 @@ We will conclude that 8.01 but please fill in your preferences by 5.01 and do no
 
 |Proposed name|Paweł|Herman|Rendong|Songsheng|Rogier|
 |---+---+-----|
-|TRAMsport sim|6|||||
-|TRAMz|3|||||
-|TRAMwayer|7|||||
-|tramspotting|8||||| 
-|TRAMadol|11|||||
-|TramCo|2|||||
-|TramJam|10|||||
-|Helpful Tram Manager|9|||||
-|Tramcident|5|||||
-|Tram Operator|1|||||
-|OperatorPRO|4|||||
+|TRAMsport sim|6|5||||
+|TRAMz|3|9||||
+|TRAMwayer|7|4||||
+|tramspotting|8|3|||| 
+|TRAMadol|11|2||||
+|TramCo|2|7||||
+|TramJam|10|11||||
+|Helpful Tram Manager|9|1||||
+|Tramcident|5|8||||
+|Tram Operator|1|10||||
+|OperatorPRO|4|6||||
