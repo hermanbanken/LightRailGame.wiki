@@ -1,0 +1,16 @@
+So we have 11 to choose from and we will do as follows: below there is a table to be filled in with numbers from 1 (lowest preference) till 11 (highest preference). Each number 1-11 must be used once so that a complete ordered list (see filled by Paweł). Then we will discard two lowest ranked by each of us and then sum up all preferences for each name. The one name to get most points will end up being the game name.
+We will conclude that 8.01 but please fill in your preferences by 5.01 and do not alter other people ranks! ;)
+
+|Proposed name|Paweł|Herman|Rendong|Songsheng|Rogier|
+|---+---+-----|
+|TRAMsport sim|6|||||
+|TRAMz|3|||||
+|TRAMwayer|7|||||
+|tramspotting|8||||| 
+|TRAMadol|11|||||
+|TramCo|2|||||
+|TramJam|10|||||
+|Helpful Tram Manager|9|||||
+|Tramcident|5|||||
+|Tram Operator|1|||||
+|OperatorPRO|4|||||
