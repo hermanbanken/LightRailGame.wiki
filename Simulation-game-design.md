@@ -9,7 +9,7 @@ This document has been devised to depict the design choices made for the Light R
 
 01. What is a current name for the simulation game initiative?
  
-   TRAMsport Sim
+   TramJam
 
 02. Who is the client?
 
